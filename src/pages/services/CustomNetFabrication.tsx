@@ -10,16 +10,16 @@ export default function CustomNetFabrication() {
   return (
     <ServiceDetailPage
       title="Custom Net & Rope Fabrication"
-      subheading="Rope, netting and stainless steel mesh made to order, in any size your project needs."
+      subheading="Rope, netting, and stainless steel mesh made to order, in any size your project needs."
       heroCta="Request a Quote"
       heroImage={fabricationLargeNet}
       heroImageAlt="Crew hand-weaving a large custom rope net"
       heroImageSize={[1200, 600]}
       intro={{
-        lead: "Fabrication is at the heart of what we do.",
+        lead: "Fabrication is the heart (and art) of what we do.",
         paragraphs: [
-          "Our crew of skilled craftsmen makes everything from simple rope lanyards to handrail nets and full-scale animal exhibits. Every net is made to order for the project it is going into.",
-          "Whether you need a net made from twine, rope or stainless steel cable, we build it to the size, mesh and strength your design calls for.",
+          "Our crew of skilled craftsmen makes everything from simple rope lanyards to handrail nets to full-scale animal exhibits. Every net is made to order for the project it is going into.",
+          "Whether you need a net made from twine, rope, or stainless steel cable, we custom build it to your specifications, whether you intend to install it yourselves or have our professional team install it for you.",
         ],
       }}
       offerings={{
@@ -28,25 +28,25 @@ export default function CustomNetFabrication() {
         items: [
           {
             title: "Custom Rope Netting",
-            body: "Hand-tied and knotted rope nets for play structures, bridges, handrails and theming. We can make nets from any rope the customer requires, and we are proud of nets made from our own NU-Line rope.",
+            body: "Hand-tied and knotted rope nets for play structures, bridges, handrails, and theming. We can make nets from any rope the customer requires, and we are proud of nets made from our own NU-Line rope.",
             image: ropeNetting,
             imageAlt: "Custom rope netting on a themed play structure",
           },
           {
             title: "Hand-Woven Stainless Steel Netting",
-            body: "Stainless steel cable mesh, woven by hand and made to order in any custom size. Ideal for zoo and aviary enclosures, handrail infill and areas that need a strong, long-lasting barrier with good visibility.",
+            body: "Stainless steel cable mesh, woven by hand and made to order in any custom size. Ideal for zoo and aviary enclosures, handrail infill, and areas that need a strong, long-lasting barrier with good visibility.",
             image: stainlessMesh,
             imageAlt: "Hand-woven stainless steel cable mesh handrail infill",
           },
           {
             title: "Machine-Knotted and Themed Netting",
-            body: "Knotted netting for barriers, sports containment and decorative or nautical theming.",
+            body: "Knotted netting for barriers, sports containment, and decorative or nautical theming.",
             image: knottedNetting,
             imageAlt: "Machine-knotted themed netting on a handrail",
           },
           {
-            title: "Rope, Cable and Rigging Components",
-            body: "Lanyards, rope handrails, cable rails and the rigging needed to install them.",
+            title: "Rope, Cable, and Rigging Components",
+            body: "Lanyards, rope handrails, cable rails, and the rigging needed to install them.",
             image: ropeCableRigging,
             imageAlt: "Rope and cable handrails with rigging hardware",
           },
@@ -56,8 +56,8 @@ export default function CustomNetFabrication() {
         eyebrow: "Materials",
         heading: "Choosing the Right Material",
         items: [
-          { title: "Rope (including NU-Line)", body: "Flexible, warm to the touch and good for play, bridges and theming." },
-          { title: "Stainless steel mesh", body: "Strong, durable and low-maintenance; the usual choice for animal enclosures and safety barriers." },
+          { title: "Rope (including NU-Line)", body: "Flexible, warm to the touch, and good for play, bridges, and theming." },
+          { title: "Stainless steel mesh", body: "Strong, durable, and low-maintenance; the usual choice for animal enclosures and safety barriers." },
           { title: "Knotted twine netting", body: "Lightweight and cost-effective for containment and sports netting." },
         ],
         note: <>Not sure which one fits? Our <InlineLink to="/services/netting-design-consultation/">design team</InlineLink> can help you choose before fabrication starts.</>,
@@ -65,9 +65,9 @@ export default function CustomNetFabrication() {
       process={{
         heading: "From Drawing to Finished Net",
         steps: [
-          { title: "Specification", body: "We confirm sizes, mesh and attachment details from your drawings or our design." },
+          { title: "Specification", body: "We confirm sizes, mesh, and attachment details from your drawings or our design." },
           { title: "Fabrication", body: "Our craftsmen build the net in our Phoenix workshop." },
-          { title: "Quality check", body: "Every net is checked for size, tension points and finish before it leaves." },
+          { title: "Quality check", body: "Every net is checked for size, tension points, and finish before it leaves." },
           { title: "Delivery or installation", body: "We ship anywhere, or our own crew installs it for you." },
         ],
       }}
@@ -89,13 +89,13 @@ export default function CustomNetFabrication() {
         items: [
           { title: "Made to order", body: "Every net is built for its project, not pulled from stock." },
           { title: "NU-Line rope", body: "Our own rope line, used across many of our projects." },
-          { title: "In-house from start to finish", body: <>The same team <InlineLink to="/services/netting-design-consultation/">designs</InlineLink>, fabricates and installs.</> },
-          { title: "Licensed contractor", body: "Licensed, bonded and insured (AZ ROC #236070)." },
+          { title: "In-house from start to finish", body: <>The same team <InlineLink to="/services/netting-design-consultation/">designs</InlineLink>, fabricates, and installs.</> },
+          { title: "Licensed contractor", body: "Licensed, bonded, and insured (AZ ROC #236070)." },
         ],
       }}
       gallery={{
         heading: "Nets We Have Fabricated",
-        intro: "Hand-tied rope, knotted netting and stainless steel mesh, each one made to order in our Phoenix workshop for the project it went into.",
+        intro: "Hand-tied rope, knotted netting, and stainless steel mesh, each one made to order in our Phoenix workshop for the project it went into.",
         photos: [
           { src: "/images/play-elements/play13.webp", alt: "Custom knotted rope net with a round porthole opening", label: "Rope netting", to: "/gallery/play-elements/" },
           { src: "/images/play-elements/play22.webp", alt: "Hand-knotted rope climbing tube", label: "Rope climbing tube", to: "/gallery/play-elements/" },
