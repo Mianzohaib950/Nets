@@ -23,6 +23,7 @@ export const applicationContent: Record<string, ApplicationContent> = {
   },
   "/applications/waterpark": {
     heading: "Waterpark & Theme Park Netting",
+    guide: { title: "Waterpark rope netting: when to repair and when to replace", to: "/blogs/waterpark-netting-repair-or-replace/" },
     faqs: [
       { question: "What netting does Nets Unlimited supply for waterparks?", answer: "We help with new attractions, refurbish existing ones, secure guest areas and elements, and build dry play areas such as rope climbs and obstacle courses." },
       { question: "Can you replace worn rope and netting on existing attractions?", answer: "Yes. Nets and ropes need maintenance and replacement over time. We can redesign older guest areas and replace old rope and net with our NU-Line rope." },
@@ -31,6 +32,7 @@ export const applicationContent: Record<string, ApplicationContent> = {
   },
   "/applications/bridge": {
     heading: "Custom Rope Bridges & Tunnels",
+    guide: { title: "Types of rope bridges for playgrounds, parks, and attractions", to: "/blogs/types-of-rope-bridges/" },
     faqs: [
       { question: "What types of rope bridges do you build?", answer: "We build stationary or solid surface bridges, suspension and moving bridges, and one-way or V-bridges made by attaching rope or netting to a cable framework." },
       { question: "What is the difference between a suspension bridge and a moving bridge?", answer: "On a suspension bridge the deck hangs below suspension cables on vertical suspenders. A moving bridge looks similar and its walking path moves, but it is not supported only by suspension cables." },
@@ -66,6 +68,7 @@ export const applicationContent: Record<string, ApplicationContent> = {
   },
   "/applications/protect": {
     heading: "Safety & Fall Protection Netting",
+    guide: { title: "Debris netting vs personnel safety netting: what's the difference?", to: "/blogs/debris-netting-vs-safety-netting/" },
     faqs: [
       { question: "What is fall and debris protection netting?", answer: "It is a passive safety system that catches people, debris or both without anyone needing to monitor it. We custom make these systems for indoor and outdoor use." },
       { question: "What is a secondary barrier?", answer: "A secondary barrier adds a layer of protection behind an existing barrier such as a handrail, queue line or glass panel, in case someone gets past the primary barrier." },

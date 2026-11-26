@@ -52,7 +52,7 @@ const pages: Record<string, PageSEO> = {
   "/gallery/we-decorate": { title: "Architectural Rope & Net Decor Gallery | Nets Unlimited", description: "View custom rope, cable, mesh and netting installations created for architectural theming and decor." },
 };
 
-pages["/blogs"] = { title: "Netting Guides & Blog | Nets Unlimited", description: "Practical guides on planning, choosing and maintaining rope, netting and cable systems for zoos, waterparks, play areas, handrails and sports facilities." };
+pages["/blogs"] = { title: "Netting Guides & Blog | Nets Unlimited", description: "Practical guides on planning, choosing, and maintaining rope, netting, and cable systems for zoos, waterparks, play areas, handrails, and sports facilities." };
 for (const post of blogPosts) pages[`/blogs/${post.slug}`] = { title: post.metaTitle, description: post.description };
 
 const notFound: PageSEO = { title: "Page Not Found | Nets Unlimited", description: "The requested page could not be found.", noindex: true };

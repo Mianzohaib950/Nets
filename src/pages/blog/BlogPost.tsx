@@ -112,8 +112,8 @@ export default function BlogPost() {
             <div>
               <p className="font-medium text-forest-900 mb-1">The Nets Unlimited team</p>
               <p className="text-sm text-foreground/75 leading-relaxed">
-                Nets Unlimited designs, fabricates, installs and inspects custom rope, netting and cable systems from Phoenix,
-                Arizona, for projects across the United States. Licensed, bonded and insured (AZ ROC #236070).{" "}
+                Nets Unlimited designs, fabricates, installs, and inspects custom rope, netting, and cable systems from Phoenix,
+                Arizona, for projects across the United States. Licensed, bonded, and insured (AZ ROC #236070).{" "}
                 <Link to="/about/" className="text-clay underline underline-offset-4 decoration-clay/40">About us</Link>
               </p>
             </div>
