@@ -9,9 +9,9 @@ import installationNettingSite from "../imports/installation-netting-site.webp";
 import { FaqSection } from "./services/ServiceDetailPage";
 import { servicesFaqs } from "../data/serviceFaqs";
 
-// The service detail pages are live but not launched yet (src/data/unlistedPages.json),
-// so the "Explore" links stay hidden. Set to true when the pages go public.
-const SHOW_SERVICE_DETAIL_LINKS = false;
+// The service detail pages are linked from here but still kept out of the sitemap (src/data/unlistedPages.json).
+// Set to false to hide the "Explore" links again.
+const SHOW_SERVICE_DETAIL_LINKS = true;
 
 const services: { title: string; body: string; image: string; badge: string; link?: { label: string; to: string } }[] = [
   {
@@ -30,7 +30,7 @@ const services: { title: string; body: string; image: string; badge: string; lin
   },
   {
     title: "Installation",
-    body: "Since our inception, Nets Unlimited has set the benchmark for quality netting and rope installations. Our team of professional installers are licensed, bonded, and insured. Supervisors are OSHA 30 trained and all installers are OSHA 10 certified at a minimum. In addition to safety conscientiousness, we aim to deliver the best customer service, regardless of how simple or complicated a project may be. Our experience ensures a professional installation with unparalleled workmanship that will keep your project looking beautiful for years to come. Having Nets Unlimited perform your installations means you know that things were done right and to the highest standards in the industry — ours.",
+    body: "Since our inception, Nets Unlimited has set the benchmark for quality netting and rope installations. Our team of professional installers are licensed, bonded, and insured. Supervisors are OSHA 30 trained and all installers are OSHA 10 certified at a minimum. In addition to safety conscientiousness, we aim to deliver the best customer service, regardless of how simple or complicated a project may be. Our experience ensures a professional installation with unparalleled workmanship that will keep your project looking beautiful for years to come. Having Nets Unlimited perform your installations means you know that things were done right and to the highest standards in the industry: ours.",
     image: installationNettingSite,
     badge: "Phase 03",
     link: { label: "Explore Netting Installation", to: "/services/netting-installation/" },
@@ -56,8 +56,8 @@ export default function Services() {
               Custom Netting Services
             </h1>
             <p className="text-primary-foreground/70 text-lg leading-[1.7] max-w-2xl">
-              Nets Unlimited plans, fabricates, installs and inspects custom rope, netting and cable systems for zoos,
-              waterparks, play areas and commercial sites across the United States. One licensed, bonded and insured team
+              Nets Unlimited plans, fabricates, installs, and inspects custom rope, netting, and cable systems for zoos,
+              waterparks, play areas, and commercial sites across the United States. One licensed, bonded, and insured team
               (AZ ROC #236070) handles your project from the first sketch to long-term maintenance.
             </p>
           </AnimateIn>

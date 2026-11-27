@@ -9,7 +9,7 @@ const industries = [
   "Restaurants / Resorts",
   "Family Entertainment Centers",
   "Golf Courses & other sport court venues",
-  "Government — International, Federal, State & Local",
+  "Government: International, Federal, State, & Local",
   "Residential Home Owners & Builders",
 ];
 
@@ -27,7 +27,7 @@ export default function About() {
             <p className="text-primary-foreground/70 text-lg leading-[1.7] max-w-2xl">
               Nets Unlimited is a Phoenix, Arizona company that designs, fabricates, installs and inspects custom rope,
               netting and cable systems for zoos, waterparks, play areas and commercial projects across the United States.
-              We are licensed, bonded and insured (AZ ROC #236070), and our team brings over 75 years of combined experience.
+              We are licensed, bonded, and insured (AZ ROC #236070), and our team brings over 75 years of combined experience.
             </p>
           </AnimateIn>
         </div>

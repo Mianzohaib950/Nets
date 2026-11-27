@@ -40,7 +40,7 @@ const stats = [
   { number: 100, suffix: "s", label: "Projects completed" },
 ];
 
-const statText = { value: "AZ ROC", label: "#236070 — Licensed & Bonded" };
+const statText = { value: "AZ ROC", label: "#236070, Licensed & Bonded" };
 
 const faqs = homeFaqs;
 
@@ -51,26 +51,34 @@ function CountUp({ target, suffix }: { target: number; suffix: string }) {
   useEffect(() => {
     const element = ref.current;
     if (!element) return;
-    const duration = 1800;
-    const steps = 60;
-    const increment = target / steps;
-    let current = 0;
-    let step = 0;
-    let timer: ReturnType<typeof setInterval> | undefined;
-    const observer = new IntersectionObserver(([entry]) => {
-      if (!entry.isIntersecting || timer) return;
-      observer.disconnect();
-      timer = setInterval(() => {
-        step++;
-        current = Math.min(Math.round(increment * step), target);
-        setCount(current);
-        if (current >= target && timer) clearInterval(timer);
-      }, duration / steps);
-    });
+    // Respect users who turn off animations: show the final number straight away.
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      setCount(target);
+      return;
+    }
+    const duration = 3500; // slow, readable count
+    const easeOutQuart = (t: number) => 1 - Math.pow(1 - t, 4); // fast start, gentle finish
+    let frame = 0;
+    let start: number | undefined;
+    const tick = (now: number) => {
+      if (start === undefined) start = now;
+      const progress = Math.min((now - start) / duration, 1);
+      setCount(Math.round(easeOutQuart(progress) * target));
+      if (progress < 1) frame = requestAnimationFrame(tick);
+    };
+    // Start only once the stats are properly on screen, not when 1px peeks in.
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (!entry.isIntersecting) return;
+        observer.disconnect();
+        frame = requestAnimationFrame(tick);
+      },
+      { threshold: 0.6 },
+    );
     observer.observe(element);
     return () => {
       observer.disconnect();
-      if (timer) clearInterval(timer);
+      cancelAnimationFrame(frame);
     };
   }, [target]);
 
@@ -100,14 +108,14 @@ const whatWeDo = [
   {
     title: "Children's Play",
     sub: "Tunnels, Climbs & Spiderweb Nets",
-    desc: "Interactive play elements that develop motor skills, coordination, and promote lifelong learning — all while increasing guest satisfaction and time on site.",
+    desc: "Interactive play elements that develop motor skills, coordination, and promote lifelong learning, all while increasing guest satisfaction and time on site.",
     image: "/images/home-cards/play.webp",
     to: "/applications/play/",
   },
   {
     title: "Handrails",
     sub: "Synthetic & Stainless Steel",
-    desc: "Beautiful, decorative handrails that meet OSHA requirements — hand-woven stainless steel, machine knotted netting, or rope handrails in any configuration.",
+    desc: "Beautiful, decorative handrails that meet OSHA requirements: hand-woven stainless steel, machine knotted netting, or rope handrails in any configuration.",
     image: "/images/home-cards/handrails.webp",
     to: "/applications/handrail/",
   },
@@ -128,7 +136,7 @@ const whatWeDo = [
   {
     title: "Rope, Cable & Hardware",
     sub: "Supporting Materials",
-    desc: "Our signature NU-Line rope, stainless steel cable, and supporting hardware — available in any material the customer requires, all fabricated to the highest standards.",
+    desc: "Our signature NU-Line rope, stainless steel cable, and supporting hardware, available in any material the customer requires, all fabricated to the highest standards.",
     image: "/images/home-cards/hardware.webp",
     to: "/applications/zoo/",
   },
@@ -217,7 +225,7 @@ export default function Home() {
 
             <p className="text-primary-foreground/70 text-xl md:text-2xl leading-relaxed mb-10 max-w-lg font-normal">
               Custom rope and netting solutions for zoos, waterparks, play areas, handrails,
-              bridges, and more — crafted with expert precision since 2003.
+              bridges, and more. Crafted with expert precision since 2003.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4">
@@ -239,7 +247,7 @@ export default function Home() {
             </div>
           </div>
 
-          {/* Image side — clips in on load, then cycles */}
+          {/* Image side: clips in on load, then cycles */}
           <div className="hidden lg:block relative overflow-hidden bg-forest-900">
             {/* Cycling images */}
               <div

@@ -26,8 +26,8 @@ export default function BlogIndex() {
               Netting Guides &amp; Blog
             </h1>
             <p className="text-primary-foreground/70 text-lg leading-[1.7] max-w-2xl">
-              Practical advice from the Nets Unlimited team on planning, choosing and looking after rope, netting and cable
-              systems for zoos, waterparks, play areas and sports facilities.
+              Practical advice from the Nets Unlimited team on planning, choosing, and looking after rope, netting, and cable
+              systems for zoos, waterparks, play areas, and sports facilities.
             </p>
           </AnimateIn>
         </div>

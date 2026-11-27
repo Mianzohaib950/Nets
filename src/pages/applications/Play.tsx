@@ -9,7 +9,7 @@ export default function Play() {
     <ApplicationPage
       pageTitle="We Play"
       heroImage={playHeroIndoorRopeCourse}
-      heroIntro="Nets Unlimited creates and builds many types of interactive children's play and obstacle course elements that ignite the imagination. Children's play elements are critical to youth development — through play, children learn and develop lifelong skills that support growth far past childhood."
+      heroIntro="Nets Unlimited creates and builds many types of interactive children's play and obstacle course elements that ignite the imagination. Children's play elements are critical to youth development. Through play, children learn and develop lifelong skills that support growth far past childhood."
       subsections={[
         {
           title: "Tunnels",

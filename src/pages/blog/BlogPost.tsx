@@ -1,5 +1,6 @@
 import { Link, useParams } from "react-router";
-import { ArrowLeft, ArrowRight } from "lucide-react";
+import { ArrowLeft, ArrowRight, ArrowUpRight } from "lucide-react";
+import { ServiceCta } from "./BlogParts";
 import { AnimateIn } from "../../components/shared/AnimateIn";
 import { blogPostMap, blogPosts } from "../../data/blogPosts";
 import { FaqSection } from "../services/ServiceDetailPage";
@@ -83,11 +84,12 @@ export default function BlogPost() {
           </nav>
 
           {/* Body */}
-          <div className="text-foreground/80 text-lg leading-[1.8]">
+          <div className="blog-body text-foreground/85 text-lg leading-[1.8]">
             {post.sections.map((section) => (
-              <section key={section.id} id={section.id} className="mb-12 scroll-mt-28">
+              <section key={section.id} id={section.id} className="mb-14 scroll-mt-28">
                 <h2 className="font-serif text-3xl font-light text-forest-900 tracking-[-0.02em] leading-[1.2] mb-5">{section.heading}</h2>
                 {section.body}
+                {section.cta && <ServiceCta cta={section.cta} />}
               </section>
             ))}
           </div>
@@ -98,8 +100,9 @@ export default function BlogPost() {
             <ul className="space-y-2 text-sm">
               {post.sources.map((source) => (
                 <li key={source.url}>
-                  <a href={source.url} target="_blank" rel="noopener" className="text-forest-900 underline underline-offset-4 decoration-clay/40 hover:decoration-clay">
+                  <a href={source.url} target="_blank" rel="noopener" className="inline-flex items-center gap-1 text-forest-900 underline underline-offset-4 decoration-clay/50 hover:text-clay hover:decoration-clay transition-colors">
                     {source.label}
+                    <ArrowUpRight size={13} className="shrink-0" aria-hidden="true" />
                   </a>
                 </li>
               ))}

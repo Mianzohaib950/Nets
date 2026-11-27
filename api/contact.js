@@ -120,7 +120,7 @@ export default async function handler(req, res) {
       replyTo: { name: submission.name, address: submission.email },
       subject: `New ${submission.subject} Inquiry | ${submission.name}`,
       text: [
-        "NETS UNLIMITED, INC. — WEBSITE CONTACT",
+        "NETS UNLIMITED, INC. | WEBSITE CONTACT",
         "",
         "A new customer inquiry has been received through the Nets Unlimited, Inc. website.",
         "",

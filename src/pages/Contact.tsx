@@ -18,11 +18,11 @@ type ContactApiResult = {
 };
 
 const hours = [
-  { day: "Monday", hours: "7:00 AM – 4:00 PM" },
-  { day: "Tuesday", hours: "7:00 AM – 4:00 PM" },
-  { day: "Wednesday", hours: "7:00 AM – 4:00 PM" },
-  { day: "Thursday", hours: "7:00 AM – 4:00 PM" },
-  { day: "Friday", hours: "7:00 AM – 4:00 PM" },
+  { day: "Monday", hours: "7:00 AM to 4:00 PM" },
+  { day: "Tuesday", hours: "7:00 AM to 4:00 PM" },
+  { day: "Wednesday", hours: "7:00 AM to 4:00 PM" },
+  { day: "Thursday", hours: "7:00 AM to 4:00 PM" },
+  { day: "Friday", hours: "7:00 AM to 4:00 PM" },
   { day: "Saturday", hours: "Closed" },
   { day: "Sunday", hours: "Closed" },
 ];
@@ -64,7 +64,7 @@ export default function Contact() {
     try {
       await submitContactForm(data);
 
-      toast.success("Thanks — your message has been sent. We'll be in touch shortly.");
+      toast.success("Thanks! Your message has been sent. We'll be in touch shortly.");
       reset();
     } catch (error) {
       toast.error(error instanceof Error ? error.message : "Unable to send your message. Please try again.");

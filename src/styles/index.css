@@ -17,3 +17,12 @@
   .hero-slide-enter { animation: hero-slide-enter 900ms ease-in-out both; }
   .hero-slide-image { animation: hero-slide-zoom 4.5s linear both; }
 }
+
+/* Blog post body: list markers, bold lead-ins and spacing. */
+.blog-body ul > li::marker,
+.blog-body ol > li::marker { color: var(--clay); font-weight: 500; }
+.blog-body li { padding-left: 0.25rem; }
+.blog-body li > strong,
+.blog-body p > strong { color: var(--forest-900); font-weight: 600; }
+.blog-body section > ul,
+.blog-body section > ol { margin-bottom: 1.25rem; }

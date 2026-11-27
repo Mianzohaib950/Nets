@@ -19,7 +19,7 @@ export default function Protect() {
         },
         {
           title: "Secondary Barrier",
-          body: "Often times in public areas there is an existing barrier — it may be a queue line, a handrail, possibly a Plexiglass barrier, or something similar. However, in today's world that is not always enough. Secondary barriers allow for an additional layer of protection beyond the handrail, to ensure that the public can enjoy your zoo, theme park, or building while mitigating the potential risk created by someone who deliberately or inadvertently circumvents the primary barrier.",
+          body: "Often times in public areas there is an existing barrier. It may be a queue line, a handrail, possibly a Plexiglass barrier, or something similar. However, in today's world that is not always enough. Secondary barriers allow for an additional layer of protection beyond the handrail, to ensure that the public can enjoy your zoo, theme park, or building while mitigating the potential risk created by someone who deliberately or inadvertently circumvents the primary barrier.",
           image: protectSecondaryBarrierWaterSlide,
         },
         {

@@ -59,7 +59,7 @@ export const applicationContent: Record<string, ApplicationContent> = {
   },
   "/applications/sport": {
     heading: "Golf & Sports Barrier Netting",
-    guide: { title: "Planning golf barrier netting: height, mesh and poles", to: "/blogs/golf-barrier-netting-planning-guide/" },
+    guide: { title: "Planning golf barrier netting: height, mesh, and poles", to: "/blogs/golf-barrier-netting-planning-guide/" },
     faqs: [
       { question: "What sports netting does Nets Unlimited install?", answer: "We build golf course and driving range barriers, baseball batting cages and ballpark barrier netting, and sport court containment netting." },
       { question: "Can you replace damaged batting cage nets?", answer: "Yes. We can build new batting cages or replace existing damaged or worn-out nets, from a single indoor cage to multiple cages for an entertainment center." },
