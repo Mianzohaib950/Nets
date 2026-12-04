@@ -77,6 +77,7 @@ export const applicationContent: Record<string, ApplicationContent> = {
   },
   "/applications/decorate": {
     heading: "Architectural Rope & Net Decor",
+    guide: { title: "Decorative rope and netting ideas for restaurants, hotels, and event spaces", to: "/blogs/decorative-netting-ideas-commercial-spaces/" },
     faqs: [
       { question: "What materials can be used for decorative netting?", answer: "Stainless steel and coil mesh give a modern look, while rope can add a jungle, desert or nautical theme to a space." },
       { question: "Where is decorative rope and netting used?", answer: "We have installed decorative rope and netting in lobbies, restaurants, guest entrances, waterparks and play areas, as shown in our decor gallery." },

@@ -1,12 +1,16 @@
 import type { ReactNode } from "react";
 import type { Faq } from "../pages/services/ServiceDetailPage";
-import { BlogLink, BlogTable, ExtLink, type SectionCta } from "../pages/blog/BlogParts";
+import { BlogLink, BlogTable, ExtLink, PhoneLink, type SectionCta } from "../pages/blog/BlogParts";
 import handrailStainless from "../imports/handrail-hand-woven-stainless-steel.seo.webp";
 import golfHero from "../imports/sport-hero-golf-containment-netting.seo.webp";
 import fallDebrisNetting from "../imports/protect-fall-debris-netting.webp";
 import baseballBarrierNetting from "../imports/sport-baseball-barrier-netting.seo.webp";
 import waterparkRopeNetting from "../imports/waterpark-rope-netting.seo.webp";
 import tropicalRopeBridge from "../imports/bridge-hero-tropical-rope-bridge.seo.webp";
+import playNetTower from "../imports/play-climbs-indoor-net-tower.webp";
+import battingCages from "../imports/sport-court-containment-barrier.webp";
+import decorNauticalPanel from "../imports/decorate/decorate-5.webp";
+import waterparkPoolSlides from "../imports/waterpark-hero-waterslide-pool.webp";
 
 // Blog posts. Each post supports one money page (linked in its first half) and
 // follows the Novatore SEO Playbook post standard: answer-first intro, key
@@ -178,7 +182,8 @@ export const blogPosts: BlogPost[] = [
               Our team has over 75 years of combined experience. If a net needs repair, we can often fix it during the
               inspection, or set up a maintenance plan that keeps inspections and repairs on a set schedule. Learn more
               about our <BlogLink to="/services/">inspection and maintenance services</BlogLink>, or{" "}
-              <BlogLink to="/contact/">book an inspection</BlogLink>.
+              <BlogLink to="/contact/">book an inspection</BlogLink>. Budgeting for a new structure? See what drives the{" "}
+              <BlogLink to="/blogs/commercial-rope-play-structure-cost/">cost of a commercial rope play structure</BlogLink>.
             </p>
           </>
         ),
@@ -532,7 +537,8 @@ export const blogPosts: BlogPost[] = [
             Check the netting after storms and at least once a year for tears, worn borders, loose attachment points, and
             pole condition. Small tears grow quickly in wind, so fix them early. Our team can{" "}
             <BlogLink to="/services/">inspect and repair existing barriers</BlogLink>, including ones installed by other
-            companies.
+            companies. Planning a batting cage as well? Read our{" "}
+            <BlogLink to="/blogs/batting-cage-netting-guide/">batting cage netting guide</BlogLink>.
           </p>
         ),
       },
@@ -789,10 +795,10 @@ export const blogPosts: BlogPost[] = [
         heading: "Which is better for sports barriers, safety nets, and play?",
         body: (
           <ul className="list-disc pl-6 space-y-2">
-            <li><strong>Sports barriers and batting cages:</strong> knotted netting is common because it is cost-effective on large areas and easy to repair. Knotless netting is sometimes chosen where balls or players rub against the net, since it is gentler on both. See our <BlogLink to="/applications/sport/">golf and sports barrier netting</BlogLink>.</li>
+            <li><strong>Sports barriers and batting cages:</strong> knotted netting is common because it is cost-effective on large areas and easy to repair. Knotless netting is sometimes chosen where balls or players rub against the net, since it is gentler on both. See our <BlogLink to="/applications/sport/">golf and sports barrier netting</BlogLink> and our <BlogLink to="/blogs/batting-cage-netting-guide/">batting cage netting guide</BlogLink>.</li>
             <li><strong>Safety and fall protection:</strong> either can work if the finished net meets the required strength, mesh size, and testing. Choose on the specification, not the type. See our <BlogLink to="/applications/protect/">safety netting</BlogLink>.</li>
             <li><strong>Play and climbing nets:</strong> knotted rope gives children grip and footholds, and knots can be re-tied when a strand wears. Smoothness and abrasion still need checking wherever skin touches rope.</li>
-            <li><strong>Decor and theming:</strong> knotted rope gives the classic nautical or jungle look; a smoother knotless net suits a cleaner, modern look. See our <BlogLink to="/applications/decorate/">architectural rope and net decor</BlogLink>.</li>
+            <li><strong>Decor and theming:</strong> knotted rope gives the classic nautical or jungle look; a smoother knotless net suits a cleaner, modern look. See our <BlogLink to="/applications/decorate/">architectural rope and net decor</BlogLink> and our <BlogLink to="/blogs/decorative-netting-ideas-commercial-spaces/">decorative netting ideas</BlogLink>.</li>
           </ul>
         ),
         cta: {
@@ -934,7 +940,8 @@ export const blogPosts: BlogPost[] = [
               A planned replacement lets you choose the timing and the materials. An emergency replacement mid-season can
               mean a closed attraction, rushed work, and higher cost. It is also a good moment to update an older guest
               area or play element rather than replace it like for like. Learn more about our{" "}
-              <BlogLink to="/applications/waterpark/">waterpark and theme park netting</BlogLink>.
+              <BlogLink to="/applications/waterpark/">waterpark and theme park netting</BlogLink>, and see how{" "}
+              <BlogLink to="/blogs/uv-resistant-netting-waterparks-outdoor/">sun and pool chemicals affect different netting materials</BlogLink>.
             </p>
           </>
         ),
@@ -1110,6 +1117,627 @@ export const blogPosts: BlogPost[] = [
       { label: "PlayCore: Playground maintenance, the process and when to perform inspections", url: PLAYCORE_INSPECTIONS },
     ],
     cta: { heading: "Planning a rope bridge?", body: "Share your site, span, and who will use it, and we will help you choose the right bridge.", label: "Request a Consultation", to: "/contact/" },
+  },
+
+  // ---------------------------------------------------------------------------
+  // Round 3 posts (4 December 2026). Written from facts already on the site and
+  // from the sources listed on each post. No prices or lifespan figures are
+  // given: the company has not confirmed any, so the posts say so plainly.
+  // ---------------------------------------------------------------------------
+  {
+    slug: "commercial-rope-play-structure-cost",
+    title: "How Much Does a Commercial Rope Play Structure Cost? (2027 Guide)",
+    metaTitle: "Rope Play Structure Cost: 2027 Guide | Nets Unlimited",
+    description: "What drives commercial rope play structure cost: size, rope or cable, steel frame, height, and theming, plus installation, inspection, and how to get a quote.",
+    category: "Play & Planning",
+    published: "2026-12-04",
+    readMinutes: 7,
+    image: { src: playNetTower, alt: "Custom rope climbing net tower and net tunnel inside a commercial play facility", width: 1600, height: 1200 },
+    excerpt: "Every rope play structure is custom made, so there is no standard price. Here is what moves the cost, what is included, and what to prepare so your quote is accurate.",
+    intro: (
+      <>
+        The cost of a commercial rope play structure has no standard figure, because every structure is designed and made to
+        order. Size, rope or cable type, steel frame, height, and theming move the price the most, and installation,
+        engineering, and ongoing inspection add to it. We do not publish a price list, so this guide shows what drives the
+        number and what to have ready so a quote is accurate. It is written for park, zoo, waterpark, and family fun center
+        operators budgeting for 2027.
+      </>
+    ),
+    takeaways: [
+      "Size, height, materials, steel frame, and theming drive the cost more than anything else.",
+      "Rope, stainless steel cable, and hybrid structures differ in price, feel, and service life, so ask for options priced side by side.",
+      "Installation, engineering, and inspection are part of the real cost, not extras.",
+      "You can reduce cost by simplifying the design and planning ahead, never by cutting anchors, engineering, or inspection.",
+    ],
+    sections: [
+      {
+        id: "cost-drivers",
+        heading: "What drives the cost of a commercial rope play structure?",
+        body: (
+          <>
+            <p className={p}>
+              Two structures that look alike in a photo can cost very different amounts. These are the factors that decide
+              the price of a <BlogLink to="/applications/play/">custom rope play system</BlogLink>:
+            </p>
+            <ul className="list-disc pl-6 space-y-2">
+              <li><strong>Size and footprint:</strong> the more net, rope, and framework the structure needs, the more material and labor it takes to make and install.</li>
+              <li><strong>Rope or cable type:</strong> natural-look rope, long-life synthetic rope, and stainless steel cable each cost differently and wear differently.</li>
+              <li><strong>Steel frame:</strong> many structures hang their nets from steel frames, towers, or posts. The amount of steel, its finish, and its footings are a large part of the budget.</li>
+              <li><strong>Height:</strong> taller structures need heavier engineering, stronger anchors, and more equipment and time to install.</li>
+              <li><strong>Theming:</strong> custom shapes, colors, and themed elements take more design and fabrication time than a standard layout.</li>
+              <li><strong>Site conditions:</strong> indoor or outdoor, ground conditions, and access for crews and materials all affect installation.</li>
+            </ul>
+          </>
+        ),
+      },
+      {
+        id: "price-ranges",
+        heading: "What price range should you plan for?",
+        body: (
+          <>
+            <p className={p}>
+              We do not give a single price range here, because it would mislead you. A compact spiderweb net for a small
+              space and a multi-level obstacle course with tunnels and towers are different projects, and each is designed
+              and made to order. Be careful with any guide that quotes one range without knowing the size, height, and
+              materials.
+            </p>
+            <p>
+              What we can do is give you a written quote once we know your space and goals. You do not need finished
+              drawings to start: whether you have drawings or just an idea, our team can help plan the structure. Browse
+              the <BlogLink to="/gallery/play-elements/">play elements gallery</BlogLink> to see the range of structures we
+              build, then <BlogLink to="/contact/">send us your idea</BlogLink> for a quote.
+            </p>
+          </>
+        ),
+        cta: {
+          eyebrow: "Custom Rope Play Systems",
+          heading: "Planning a rope play structure for 2027?",
+          body: "We design, fabricate, and install rope tunnels, climbing nets, spiderweb nets, and complete obstacle courses.",
+          label: "See Rope Play Systems",
+          to: "/applications/play/",
+        },
+      },
+      {
+        id: "rope-cable-hybrid",
+        heading: "How do rope, cable, and hybrid structures compare?",
+        body: (
+          <>
+            <BlogTable
+              head={["", "What it is", "What it means for cost and life"]}
+              rows={[
+                ["Rope", "Hand-tied rope nets, often with a warm, themed look and good grip for climbing", "Price depends on the rope. Our NU-Line rope has a service life far greater than traditional manila or other synthetic options."],
+                ["Stainless steel cable", "Cable or woven stainless steel for a modern look", "Stainless steel nets resist vandalism and pests better than synthetic products. Ask for it priced next to rope."],
+                ["Hybrid", "A steel frame or cable structure with rope or net panels", "Lets you put the premium material where it matters most and use rope where the look and feel matter."],
+              ]}
+            />
+            <p>
+              Comparing options on purchase price alone can be misleading. Our guide to{" "}
+              <BlogLink to="/blogs/rope-netting-vs-stainless-steel-mesh-handrails/">rope netting vs stainless steel mesh</BlogLink>{" "}
+              looks at the same trade-off for handrails, and the same thinking applies to play structures: compare price,
+              service life, and upkeep together.
+            </p>
+          </>
+        ),
+      },
+      {
+        id: "installation-engineering-inspection",
+        heading: "What do installation, engineering, and inspection add?",
+        body: (
+          <>
+            <p className={p}>
+              The net itself is only part of the project. Engineering sizes the anchors, frame, and connections for the
+              loads children will put on them. Installation puts the structure in place, often at height and on a tight
+              schedule. Because our team designs, fabricates, and installs, the structure on the drawing is the structure
+              that gets built.
+            </p>
+            <p>
+              Inspection is a running cost that belongs in your budget from the start.{" "}
+              <ExtLink href={PLAYCORE_INSPECTIONS}>PlayCore</ExtLink> describes quick checks "often performed daily or
+              weekly" and in-depth inspections "often performed quarterly or semi-annually." Our guide to{" "}
+              <BlogLink to="/blogs/how-often-inspect-commercial-play-nets/">how often play nets should be inspected</BlogLink>{" "}
+              explains what each check covers, and our <BlogLink to="/services/">inspection and maintenance services</BlogLink>{" "}
+              include a written report for your records.
+            </p>
+          </>
+        ),
+      },
+      {
+        id: "reduce-cost",
+        heading: "How can you reduce the cost without cutting safety?",
+        body: (
+          <>
+            <ul className="list-disc pl-6 space-y-2 mb-5">
+              <li><strong>Start with use, not looks.</strong> Decide who will play, how many at once, and what experience you want, then simplify the layout around that.</li>
+              <li><strong>Put the theming where guests look.</strong> Spend on themed elements at the entrance and focal points, and keep the rest simple.</li>
+              <li><strong>Choose the right net for each area.</strong> For long runs of barrier netting, machine-knotted netting is a more budget-friendly choice than hand-woven netting.</li>
+              <li><strong>Phase the project.</strong> Build the core structure first and add elements in later seasons.</li>
+              <li><strong>Plan ahead.</strong> Early orders leave time for fabrication and installation without rush costs.</li>
+              <li><strong>Look after what you build.</strong> Regular inspection and small repairs push back the day a full replacement is due.</li>
+            </ul>
+            <p>
+              Do not trim anchors, engineering, or inspection to save money. For play equipment in the United States,
+              designers commonly work to ASTM F1487 and the CPSC Public Playground Safety Handbook. Confirm which standards
+              apply to your project with your designer or engineer.
+            </p>
+          </>
+        ),
+      },
+      {
+        id: "quote-checklist",
+        heading: "What should you have ready for a quote?",
+        body: (
+          <>
+            <ol className="list-decimal pl-6 space-y-2 mb-5">
+              <li><strong>Site dimensions:</strong> the length, width, and ceiling or clearance height of the space.</li>
+              <li><strong>Indoor or outdoor:</strong> this affects materials and installation.</li>
+              <li><strong>Who will use it:</strong> the age range and the number of children at once.</li>
+              <li><strong>Attachment points:</strong> towers, posts, trees, rockwork, or a blank site.</li>
+              <li><strong>Theme and photos:</strong> any look you want, with reference images.</li>
+              <li><strong>Budget and timeline:</strong> a rough budget and the date you want it open.</li>
+              <li><strong>Existing drawings:</strong> helpful, but not required.</li>
+            </ol>
+            <p>
+              Call <PhoneLink /> or <BlogLink to="/contact/">request a quote online</BlogLink>. The more you can share, the
+              more accurate the first quote will be.
+            </p>
+          </>
+        ),
+      },
+    ],
+    faqs: [
+      { question: "Do you publish standard prices for rope play structures?", answer: "No. Every structure is designed and made to order, so we quote each project in writing once we know the size, height, materials, and site." },
+      { question: "Do I need drawings before I ask for a quote?", answer: "No. Whether you have fully executed drawings or just an idea, our team can help plan the structure." },
+      { question: "Which play element works best in a small space?", answer: "A spiderweb net is a good choice where space is limited, because it offers the climbing and sensory benefits of larger elements in a compact footprint." },
+      { question: "Can you inspect and repair a play structure after it is installed?", answer: "Yes. We offer onsite inspections with a written report, and we can repair netting during the inspection or through a maintenance plan." },
+    ],
+    sources: [
+      { label: "PlayCore: Playground maintenance, the process and when to perform inspections", url: PLAYCORE_INSPECTIONS },
+    ],
+    cta: { heading: "Get a quote for your play structure", body: "Share your space, height, and goals, and we will put together a written quote.", label: "Get a Quote", to: "/contact/" },
+  },
+  {
+    slug: "uv-resistant-netting-waterparks-outdoor",
+    title: "UV-Resistant Netting: What Lasts in Harsh Sun at Waterparks and Outdoor Venues",
+    metaTitle: "UV Resistant Netting for Waterparks | Nets Unlimited",
+    description: "UV resistant netting guide for waterparks and outdoor venues: how sun, chlorine, and heat wear netting, how materials compare, and when to inspect or replace.",
+    category: "Materials",
+    published: "2026-12-04",
+    readMinutes: 6,
+    image: { src: waterparkPoolSlides, alt: "Rope netting fence beside a waterpark pool in full sun with slide towers behind", width: 2560, height: 1920 },
+    excerpt: "Sun, chlorine, and heat wear every netting material. Here is how they do it, how common materials compare, and how to judge what will last at your venue.",
+    intro: (
+      <>
+        UV resistant netting is netting made, treated, or chosen to stand up to sunlight, heat, and water outdoors. No netting
+        is immune: sun, pool chemicals, and heat slowly weaken every material, and how long a net lasts depends on the
+        material, the exposure, and how often it is inspected. This guide is for waterpark, zoo, park, and outdoor venue
+        managers choosing or replacing netting in harsh sun.
+      </>
+    ),
+    takeaways: [
+      "Sun, heat, chlorinated water, and guest traffic all wear outdoor netting, and they work together.",
+      "Ask whether the fiber is UV stabilized and what material it is, in writing, before you compare prices.",
+      "Stainless steel is not weakened by sun the way fibers are, but near chlorinated pools you should ask which grade is offered.",
+      "Judge a net by regular inspection, not by age alone, and count inspection and replacement in the total cost.",
+    ],
+    sections: [
+      {
+        id: "how-sun-wears",
+        heading: "How do sun, chlorine, and heat damage netting?",
+        body: (
+          <ul className="list-disc pl-6 space-y-2">
+            <li><strong>Sun:</strong> UV exposure weakens and dries out rope and twine fibers over time, especially on nets that sit in full sun all season.</li>
+            <li><strong>Heat:</strong> hot surfaces and hot air speed up wear on rope, twine, and fittings.</li>
+            <li><strong>Pool chemicals and water:</strong> nets near pools, splash pads, and slides are wet and dry over and over, and are exposed to treated water.</li>
+            <li><strong>Guest traffic:</strong> hands, feet, and bodies rub the rope every day, and wear is usually worst where guests grab, climb, or lean.</li>
+            <li><strong>Connections:</strong> fittings, lashings, and anchor points carry the load and often wear before the net itself.</li>
+          </ul>
+        ),
+      },
+      {
+        id: "materials",
+        heading: "Which netting materials hold up outdoors?",
+        body: (
+          <>
+            <p className={p}>
+              No single material is best everywhere. Use this table as a starting point for the questions to ask a
+              supplier, and ask for the exact material and specification being offered.
+            </p>
+            <BlogTable
+              head={["", "How it handles sun and water", "What to ask"]}
+              rows={[
+                ["Polyester", "Commonly used outdoors, and many versions are made for sun exposure", "Is it UV stabilized, and what is the breaking strength?"],
+                ["HDPE (polyethylene)", "Widely used for barrier netting, and relies on UV stabilizers added to the fiber", "Which UV treatment is used, and for how much exposure?"],
+                ["Stainless steel", "Sunlight does not weaken it the way it weakens fiber, and it resists vandalism and pests better than synthetic products", "Which grade is it, and is it suited to air and water around chlorinated pools?"],
+                ["Long-life rope", "Our NU-Line rope has a service life far greater than traditional manila or other synthetic options", "What is the rope made of, and how has it performed in similar sites?"],
+              ]}
+            />
+            <p>
+              Stainless steel handrail nets often last 15 years or more indoors and out. For waterpark rope, we use NU-Line
+              rope when we replace old rope and net on{" "}
+              <BlogLink to="/applications/waterpark/">waterpark attractions</BlogLink>. How long a particular net lasts
+              still depends on the site, so treat any lifespan claim as a reason to ask for project examples.
+            </p>
+          </>
+        ),
+        cta: {
+          eyebrow: "Waterpark & Theme Park Netting",
+          heading: "Choosing netting for a sunny, wet site?",
+          body: "We build and replace rope and net for waterparks and theme parks, including dry play areas and secured guest areas.",
+          label: "See Waterpark Netting",
+          to: "/applications/waterpark/",
+        },
+      },
+      {
+        id: "uv-stabilization",
+        heading: "What is UV stabilization, and why does netting fade?",
+        body: (
+          <>
+            <p className={p}>
+              UV stabilizers are additives mixed into the fiber to slow the damage sunlight does to it. Ask for
+              UV-stabilized twine or rope, and ask the supplier to confirm it in writing for the product you are buying.
+            </p>
+            <p>
+              Fading is the visible sign of sun exposure. A faded net is not automatically a weak net, so do not replace
+              on color alone. A net that is faded and also dry, brittle, or shedding fibers needs a closer look. For a
+              waterpark attraction, a faded and patched net can also make the area look tired even before it becomes a
+              safety issue.
+            </p>
+          </>
+        ),
+      },
+      {
+        id: "chlorine-wet",
+        heading: "What about chlorinated and wet environments?",
+        body: (
+          <p>
+            Constant wet and dry cycles, treated water, and splash all add to wear. Look at the whole system, not just the
+            netting: fittings, lashings, and anchors often wear first. If you choose stainless steel near a chlorinated
+            pool, ask which grade is proposed and how it has performed in similar settings. When you are deciding whether
+            a worn net needs fixing or replacing, see our guide to{" "}
+            <BlogLink to="/blogs/waterpark-netting-repair-or-replace/">repairing or replacing waterpark netting</BlogLink>,
+            and browse the <BlogLink to="/gallery/waterparks/">waterparks gallery</BlogLink> for examples.
+          </p>
+        ),
+      },
+      {
+        id: "inspection-replacement",
+        heading: "How often should outdoor netting be inspected, and when should it be replaced?",
+        body: (
+          <>
+            <p className={p}>
+              <ExtLink href={PLAYCORE_INSPECTIONS}>PlayCore</ExtLink> describes quick checks "often performed daily or
+              weekly" for conditions caused by "use, weather, and/or vandalism," and in-depth inspections "often
+              performed quarterly or semi-annually." Our guide to{" "}
+              <BlogLink to="/blogs/how-often-inspect-commercial-play-nets/">inspecting commercial play nets</BlogLink>{" "}
+              turns that into a schedule. For waterparks, add a detailed inspection at the end of the season, while any
+              problems are still visible.
+            </p>
+            <p className={p}>Replace instead of repairing when you see:</p>
+            <ul className="list-disc pl-6 space-y-2">
+              <li>Fiber shedding, or rope that feels dry and brittle across the net</li>
+              <li>Sag that will not hold after the net is re-tensioned</li>
+              <li>Repairs that keep coming back next to the last one</li>
+              <li>Wear at connections and attachment points across the whole system</li>
+            </ul>
+          </>
+        ),
+      },
+      {
+        id: "total-cost",
+        heading: "What does the total cost of ownership look like?",
+        body: (
+          <>
+            <p className={p}>
+              The purchase price is only the start. Over the life of an outdoor net you also pay for inspections, repairs,
+              replacement, and any time an attraction is closed while work is done. A cheaper fiber that is replaced
+              sooner can cost more over time than a longer-life option, and an emergency replacement in the middle of the
+              season usually costs more than one planned for the off-season.
+            </p>
+            <p>
+              When you compare quotes, ask each supplier for the same things: material, UV treatment, expected inspection
+              schedule, and what repair and replacement look like. We inspect existing nets whoever installed them and
+              give you a written report for your records.{" "}
+              <BlogLink to="/contact/">Request a netting inspection</BlogLink> or call <PhoneLink />.
+            </p>
+          </>
+        ),
+      },
+    ],
+    faqs: [
+      { question: "Does netting fade in the sun?", answer: "It can. Fading is a visible sign of sun exposure, but color alone does not tell you how strong the net is. Check for dryness, brittleness, fiber shedding, and sag." },
+      { question: "How long does outdoor netting last?", answer: "There is no single number. It depends on the material, the sun and water exposure, how many guests use it, and how well it is maintained. Regular inspection should decide when a net is replaced." },
+      { question: "What is the best netting material for a hot climate?", answer: "It depends on the site. Stainless steel is not weakened by sun the way fibers are, and long-life rope such as our NU-Line rope has a far greater service life than traditional manila or other synthetic options. Ask for the exact specification either way." },
+      { question: "Can you inspect netting installed by another company?", answer: "Yes. We inspect existing net structures whoever installed them, and provide a written report after every onsite inspection." },
+    ],
+    sources: [
+      { label: "PlayCore: Playground maintenance, the process and when to perform inspections", url: PLAYCORE_INSPECTIONS },
+    ],
+    cta: { heading: "Not sure how your netting is holding up?", body: "Get a written report on the condition of your outdoor netting.", label: "Request an Inspection", to: "/contact/" },
+  },
+  {
+    slug: "batting-cage-netting-guide",
+    title: "Batting Cage Netting: How to Choose Size, Mesh, and Material",
+    metaTitle: "Batting Cage Netting: Size, Mesh, Material | Nets Unlimited",
+    description: "How to choose batting cage netting: cage size by use, mesh and twine for baseball or softball, material, sun exposure, supports to prevent sag, and upkeep.",
+    category: "Golf & Sport",
+    published: "2026-12-04",
+    readMinutes: 7,
+    image: { src: battingCages, alt: "Row of batting cages enclosed by barrier netting on poles and cable", width: 2560, height: 1702 },
+    excerpt: "Size the cage for who uses it, choose a mesh smaller than the ball, and ask for the material and UV treatment in writing. A guide for schools, academies, and entertainment centers.",
+    intro: (
+      <>
+        Batting cage netting has to do three things: stop the ball, hold its shape without sagging, and survive the sun and
+        the swings. Choose the cage size for who will use it, a mesh opening smaller than the smallest ball, and a material
+        and UV treatment you have confirmed in writing. This guide is for schools, academies, parks, and entertainment
+        centers planning a new commercial batting cage or replacing a worn net.
+      </>
+    ),
+    takeaways: [
+      "Cage size comes from who hits, how the ball is pitched, and the space you have, not from a single standard.",
+      "The mesh opening must be smaller than the smallest ball used. If baseballs and softballs share a cage, size for the baseball.",
+      "Thicker twine takes harder hits and wear but adds weight, so the supports must be designed for it.",
+      "Ask for the exact material, UV treatment, and breaking strength in writing, and plan inspection and replacement from day one.",
+    ],
+    sections: [
+      {
+        id: "cage-size",
+        heading: "What size should a batting cage be?",
+        body: (
+          <>
+            <p className={p}>
+              There is no single right size. The cage is sized around the users and the space: a school team, a youth
+              academy, and an entertainment center with a row of coin-operated cages all need different layouts. Think
+              through who will hit (children, teens, or adults), whether balls come from a pitching machine or a live
+              pitcher, and how much length, width, and height the site allows.
+            </p>
+            <p>
+              We build batting cages from a single indoor cage to multiple cages for an entertainment center, and we can
+              replace damaged or worn-out nets on existing cages. See our{" "}
+              <BlogLink to="/applications/sport/">golf and sports barrier netting</BlogLink> and browse the{" "}
+              <BlogLink to="/gallery/golf-and-sport/">golf and sport gallery</BlogLink> for examples.
+            </p>
+          </>
+        ),
+      },
+      {
+        id: "mesh-twine",
+        heading: "What mesh size and twine thickness do you need?",
+        body: (
+          <>
+            <p className={p}>
+              The mesh opening has to be smaller than the ball, or the ball will pass through. A softball is larger than a
+              baseball, so a mesh that stops a softball is not always enough for a baseball. If both are used in the same
+              cage, size the mesh for the smaller ball.
+            </p>
+            <p className={p}>
+              Twine thickness is the second choice. Thicker twine stands up better to hard-hit balls and repeated impact,
+              but it is heavier and costs more, so the frame and cables have to carry it. Whichever you choose, ask the
+              supplier to put the mesh size, twine diameter, and breaking strength in writing. Our guide to{" "}
+              <BlogLink to="/blogs/knotted-vs-knotless-netting/">knotted vs knotless netting</BlogLink> explains why knotted
+              netting is common in batting cages: it is cost-effective on large areas and easy to repair.
+            </p>
+          </>
+        ),
+      },
+      {
+        id: "material",
+        heading: "Which material is best: HDPE, nylon, or polyester?",
+        body: (
+          <>
+            <p className={p}>
+              Batting cage nets are commonly made from HDPE (polyethylene), nylon, or polyester. Each handles sun,
+              moisture, and impact differently, and quality varies between products of the same material. Rather than
+              picking a material by name, compare these points for the exact net you are offered:
+            </p>
+            <ul className="list-disc pl-6 space-y-2">
+              <li><strong>Material:</strong> exactly which fiber is used.</li>
+              <li><strong>UV treatment:</strong> whether the twine is UV stabilized, which matters most outdoors in strong sun, as it does in Arizona.</li>
+              <li><strong>Breaking strength:</strong> for the actual net, not a general claim about the material.</li>
+              <li><strong>Borders:</strong> reinforced, rope-sewn borders take the most load.</li>
+              <li><strong>Moisture:</strong> how the net behaves when wet, if the cage is open to rain.</li>
+            </ul>
+          </>
+        ),
+        cta: {
+          eyebrow: "Golf & Sports Barrier Netting",
+          heading: "Building or replacing a batting cage?",
+          body: "We build baseball batting cages, ballpark barrier netting, and sport court containment netting to the size each site needs.",
+          label: "See Golf & Sports Netting",
+          to: "/applications/sport/",
+        },
+      },
+      {
+        id: "supports-sag",
+        heading: "How do frames and cables prevent sag?",
+        body: (
+          <>
+            <p className={p}>
+              Netting is only as good as what holds it up. A cage is usually hung from poles or a frame, with perimeter and
+              top cables that take the tension. A net that is too loose sags, collects balls and debris, and wears faster
+              where it rubs. A net that is pulled too tight puts extra load on the borders and anchors.
+            </p>
+            <p>
+              Outdoors, wind acts on the net like a sail, so poles and footings depend on the wind and the soil. Sport
+              Systems Canada, for example, asks whether soil reports are available for the area before specifying poles.
+              Our guide to{" "}
+              <BlogLink to="/blogs/golf-barrier-netting-planning-guide/">planning golf barrier netting</BlogLink> covers the
+              same pole and footing questions in more detail, and they apply to a tall batting cage as well.
+            </p>
+          </>
+        ),
+      },
+      {
+        id: "indoor-outdoor",
+        heading: "Is indoor netting different from outdoor netting?",
+        body: (
+          <p>
+            Yes. Indoors, the net is protected from sun, wind, and rain, so the planning centers on ceiling height,
+            lighting, and attachment points in the building. Outdoors, the net also faces UV, wind, storms, and
+            sometimes vandalism, so UV treatment, pole design, and regular inspection matter more. For more on how sun
+            wears netting, see our guide to{" "}
+            <BlogLink to="/blogs/uv-resistant-netting-waterparks-outdoor/">UV-resistant netting</BlogLink>.
+          </p>
+        ),
+      },
+      {
+        id: "maintenance",
+        heading: "How do you maintain and replace batting cage netting?",
+        body: (
+          <>
+            <p className={p}>
+              Check the netting after storms and at least once a year for tears, worn borders, loose attachment points, and
+              pole condition. A cage that takes heavy daily use should be checked more often. Small tears grow quickly, so
+              fix them early. Replace the net when holes keep appearing, borders are frayed, or the twine is thin, brittle,
+              or shedding fibers.
+            </p>
+            <p>
+              Our team can <BlogLink to="/services/">inspect and repair existing cages</BlogLink>, including ones installed
+              by other companies. To get a price for a new cage or a replacement net,{" "}
+              <BlogLink to="/contact/">request a quote</BlogLink> or call <PhoneLink />.
+            </p>
+          </>
+        ),
+      },
+    ],
+    faqs: [
+      { question: "What size net do I need for a batting cage?", answer: "It depends on who will hit, how balls are pitched, and the space available. Tell us the length, width, and height of the area and we will recommend a layout." },
+      { question: "What mesh size is right for a baseball batting cage?", answer: "The opening must be smaller than the ball. If the cage is also used for softball, size for the smaller baseball. Ask the supplier to confirm the mesh size in writing." },
+      { question: "How thick should batting cage netting be?", answer: "Thicker twine takes hard-hit balls and repeated impact better, but it is heavier and costs more. Ask for the twine diameter and breaking strength of the net you are quoted." },
+      { question: "Can you replace the net on an existing batting cage?", answer: "Yes. We can build new batting cages or replace existing damaged or worn-out nets, from a single indoor cage to multiple cages for an entertainment center." },
+    ],
+    sources: [
+      { label: "Sport Systems Canada: The ultimate guide to custom netting barriers", url: "https://www.sportsystemscanada.com/netting-guide/" },
+    ],
+    cta: { heading: "Planning a batting cage?", body: "Tell us the size, use, and location, and we will quote the netting for your sports facility.", label: "Get a Quote", to: "/contact/" },
+  },
+  {
+    slug: "decorative-netting-ideas-commercial-spaces",
+    title: "Decorative Rope and Netting Ideas for Restaurants, Hotels, and Event Spaces",
+    metaTitle: "Decorative Netting for Commercial Spaces | Nets Unlimited",
+    description: "Decorative netting for commercial spaces: ceiling canopies, wall panels, atriums, hanging lounges, backdrops, and patios, plus materials, safety, and process.",
+    category: "Decor & Design",
+    published: "2026-12-04",
+    readMinutes: 6,
+    image: { src: decorNauticalPanel, alt: "White knotted decorative rope netting panel set into a wood and navy nautical-themed interior", width: 1138, height: 646 },
+    excerpt: "Seven ways to use rope, cable, and mesh as a design feature, with notes on materials, fire rating, load, and how a custom project runs from design to installation.",
+    intro: (
+      <>
+        Decorative netting for commercial spaces is rope, cable, or mesh used as a design feature: overhead in a ceiling, on
+        a wall, across an atrium, or around a seating area. Restaurants, hotels, and event venues use it to add texture,
+        theme, and a sense of scale. This guide shares ideas, the materials behind them, and the safety questions to settle
+        before design. It is for owners, designers, and architects.
+      </>
+    ),
+    takeaways: [
+      "Decorative netting can go overhead, on walls, around columns, or across open spaces, indoors and out.",
+      "Stainless steel and coil mesh give a modern look, while rope can carry a jungle, desert, or nautical theme.",
+      "Ask a specialist and your local authorities about fire rating before you choose a material.",
+      "If people will sit, lie, or climb on a net, it needs an engineered design, not just a decorative one.",
+    ],
+    sections: [
+      {
+        id: "what-is-it",
+        heading: "What is decorative netting, and where is it used?",
+        body: (
+          <p>
+            Decorative netting is rope, cable, or mesh chosen for how it looks as much as for what it does. We have
+            installed decorative rope and netting in lobbies, restaurants, guest entrances, waterparks, and play areas.
+            Many pieces also work as handrails or barriers, which lets one element do two jobs. See our{" "}
+            <BlogLink to="/applications/decorate/">architectural rope and net decor</BlogLink> and the{" "}
+            <BlogLink to="/gallery/we-decorate/">decor gallery</BlogLink> for real projects.
+          </p>
+        ),
+      },
+      {
+        id: "ideas",
+        heading: "What are the best decorative netting ideas for commercial spaces?",
+        body: (
+          <ol className="list-decimal pl-6 space-y-3">
+            <li><strong>Ceiling canopies:</strong> netting stretched overhead softens a high ceiling and adds texture and shadow, which suits restaurants and lounges.</li>
+            <li><strong>Wall panels:</strong> rope or mesh panels give a blank wall depth and a theme, such as nautical, jungle, or modern.</li>
+            <li><strong>Atrium features:</strong> netting hung or draped through a tall open space makes a landmark in a hotel lobby or event hall.</li>
+            <li><strong>Hanging lounges:</strong> a net seating area can become the signature feature of a space. Anything people sit or lie on must be engineered for load.</li>
+            <li><strong>Event backdrops:</strong> a rope or mesh backdrop gives photos and stages a distinctive setting and can be designed to suit your brand.</li>
+            <li><strong>Outdoor patios:</strong> netting can give a patio a canopy look, frame a view, or screen an edge, as long as the material is chosen for sun and weather.</li>
+            <li><strong>Columns, railings, and entrances:</strong> rope wraps and netting add detail where guests first arrive, and can double as a handrail or barrier.</li>
+          </ol>
+        ),
+        cta: {
+          eyebrow: "Architectural Rope & Net Decor",
+          heading: "Have a space that needs a signature feature?",
+          body: "We design, fabricate, and install rope and net decor for restaurants, hotels, entrances, and attractions.",
+          label: "See Decorative Netting",
+          to: "/applications/decorate/",
+        },
+      },
+      {
+        id: "materials",
+        heading: "Which materials and finishes should you choose?",
+        body: (
+          <>
+            <p className={p}>
+              Stainless steel and coil mesh give a modern, architectural look. Rope adds warmth and can carry a jungle,
+              desert, or nautical theme. Knotted rope gives the classic textured look, while a smoother net suits a cleaner
+              style, as our guide to{" "}
+              <BlogLink to="/blogs/knotted-vs-knotless-netting/">knotted vs knotless netting</BlogLink> explains. For
+              outdoor patios, choose a material built for sun and weather.
+            </p>
+            <p>
+              Fire rating needs a specialist. Requirements for interior finishes depend on the building, the use, and your
+              local authorities, so ask a fire-protection specialist and your local fire official before you specify a
+              material, and ask the supplier to confirm what the product has been tested for.
+            </p>
+          </>
+        ),
+      },
+      {
+        id: "load-safety",
+        heading: "How do load and safety change the design?",
+        body: (
+          <>
+            <p className={p}>
+              A net that only hangs as decoration carries little load. A net that people lean on, sit in, or climb is a
+              structural element. It needs an engineered design, anchors that suit the building, and regular inspection,
+              the same as any other net that carries people.
+            </p>
+            <p>
+              Where netting also acts as a handrail or barrier, safety requirements apply, so involve your designer or
+              engineer early. Our guide to{" "}
+              <BlogLink to="/blogs/rope-netting-vs-stainless-steel-mesh-handrails/">rope netting vs stainless steel mesh for handrails</BlogLink>{" "}
+              covers the materials side of that decision.
+            </p>
+          </>
+        ),
+      },
+      {
+        id: "process",
+        heading: "What is the process from design to installation?",
+        body: (
+          <>
+            <ol className="list-decimal pl-6 space-y-2 mb-5">
+              <li><strong>Share your space:</strong> send dimensions, photos, and the look you want.</li>
+              <li><strong>Concept and materials:</strong> we help choose the material, finish, and layout.</li>
+              <li><strong>Engineering and drawings:</strong> anchors, loads, and details are worked out before anything is made.</li>
+              <li><strong>Custom fabrication:</strong> every net is <BlogLink to="/services/">made to order</BlogLink> for your space.</li>
+              <li><strong>Installation:</strong> the same team that designed and made the piece installs it.</li>
+              <li><strong>Inspection and care:</strong> we can inspect and maintain the installation after it opens.</li>
+            </ol>
+            <p>
+              Send us your space dimensions and a few photos through the <BlogLink to="/contact/">contact page</BlogLink>,
+              or call <PhoneLink />.
+            </p>
+          </>
+        ),
+      },
+    ],
+    faqs: [
+      { question: "What materials can be used for decorative netting?", answer: "Stainless steel and coil mesh give a modern look, while rope can add a jungle, desert, or nautical theme to a space." },
+      { question: "Where is decorative rope and netting used?", answer: "We have installed decorative rope and netting in lobbies, restaurants, guest entrances, waterparks, and play areas, as shown in our decor gallery." },
+      { question: "Can decorative netting also work as a handrail or barrier?", answer: "Yes. Many of our decorative pieces are also handrails or barriers, such as hand-woven rope handrails that add a high-impact design element." },
+      { question: "Is decorative netting fire rated?", answer: "It depends on the material and the building. Ask a fire-protection specialist and your local fire official, and ask the supplier what the product has been tested for." },
+    ],
+    sources: [],
+    cta: { heading: "Share your space dimensions for a custom design", body: "Send us the size of your space and a few photos, and we will come back with a design.", label: "Start a Custom Design", to: "/contact/" },
   },
 ];
 

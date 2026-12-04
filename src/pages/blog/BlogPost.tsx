@@ -95,19 +95,21 @@ export default function BlogPost() {
           </div>
 
           {/* Sources */}
-          <div className="border-t border-border pt-8 mb-10">
-            <h2 className="text-xs font-medium tracking-widest uppercase text-foreground/60 mb-3">Sources</h2>
-            <ul className="space-y-2 text-sm">
-              {post.sources.map((source) => (
-                <li key={source.url}>
-                  <a href={source.url} target="_blank" rel="noopener" className="inline-flex items-center gap-1 text-forest-900 underline underline-offset-4 decoration-clay/50 hover:text-clay hover:decoration-clay transition-colors">
-                    {source.label}
-                    <ArrowUpRight size={13} className="shrink-0" aria-hidden="true" />
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </div>
+          {post.sources.length > 0 && (
+            <div className="border-t border-border pt-8 mb-10">
+              <h2 className="text-xs font-medium tracking-widest uppercase text-foreground/60 mb-3">Sources</h2>
+              <ul className="space-y-2 text-sm">
+                {post.sources.map((source) => (
+                  <li key={source.url}>
+                    <a href={source.url} target="_blank" rel="noopener" className="inline-flex items-center gap-1 text-forest-900 underline underline-offset-4 decoration-clay/50 hover:text-clay hover:decoration-clay transition-colors">
+                      {source.label}
+                      <ArrowUpRight size={13} className="shrink-0" aria-hidden="true" />
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
 
           {/* Author box */}
           <div className="flex flex-col sm:flex-row gap-5 bg-secondary rounded-[4px] p-6 md:p-8 mb-6">

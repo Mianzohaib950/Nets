@@ -30,6 +30,15 @@ export function ExtLink({ href, children }: { href: string; children: ReactNode 
   );
 }
 
+/** Click-to-call link for the company phone number. */
+export function PhoneLink() {
+  return (
+    <a href="tel:4805151300" className={linkClass}>
+      480-515-1300
+    </a>
+  );
+}
+
 export interface SectionCta {
   /** Small label above the heading, e.g. the service or application name. */
   eyebrow: string;
