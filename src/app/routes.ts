@@ -2,6 +2,7 @@ import type { ComponentType } from "react";
 import type { RouteObject } from "react-router";
 import Root from "../components/layout/Root";
 import Home from "../pages/Home";
+import { SHOW_BLOGS } from "../data/siteFlags";
 
 // Route-level `lazy` lets the router finish loading the matched page before the
 // first render, so a prerendered page is replaced by identical markup instead of
@@ -32,8 +33,12 @@ export const routes: RouteObject[] = [
       { path: "applications/sport", lazy: page(() => import("../pages/applications/Sport")) },
       { path: "applications/protect", lazy: page(() => import("../pages/applications/Protect")) },
       { path: "applications/decorate", lazy: page(() => import("../pages/applications/Decorate")) },
-      { path: "blogs", lazy: page(() => import("../pages/blog/BlogIndex")) },
-      { path: "blogs/:slug", lazy: page(() => import("../pages/blog/BlogPost")) },
+      ...(SHOW_BLOGS
+        ? [
+            { path: "blogs", lazy: page(() => import("../pages/blog/BlogIndex")) },
+            { path: "blogs/:slug", lazy: page(() => import("../pages/blog/BlogPost")) },
+          ]
+        : []),
       { path: "gallery", lazy: page(() => import("../pages/gallery/GalleryIndex")) },
       { path: "gallery/:category", lazy: page(() => import("../pages/gallery/GalleryCategory")) },
       { path: "*", lazy: page(() => import("../pages/NotFound")) },

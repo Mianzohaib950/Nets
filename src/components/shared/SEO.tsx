@@ -2,6 +2,7 @@ import { useEffect } from "react";
 import { useLocation } from "react-router";
 import { homeFaqs } from "../../data/homeFaqs";
 import { isGonePath } from "../../data/goneUrls";
+import { SHOW_BLOGS } from "../../data/siteFlags";
 import unlistedPages from "../../data/unlistedPages.json";
 import { applicationContent } from "../../data/applicationContent";
 import { blogPostMap, blogPosts } from "../../data/blogPosts";
@@ -52,8 +53,8 @@ const pages: Record<string, PageSEO> = {
   "/gallery/we-decorate": { title: "Architectural Rope & Net Decor Gallery | Nets Unlimited", description: "View custom rope, cable, mesh and netting installations created for architectural theming and decor." },
 };
 
-pages["/blogs"] = { title: "Netting Guides & Blog | Nets Unlimited", description: "Practical guides on planning, choosing, and maintaining rope, netting, and cable systems for zoos, waterparks, play areas, handrails, and sports facilities." };
-for (const post of blogPosts) pages[`/blogs/${post.slug}`] = { title: post.metaTitle, description: post.description };
+if (SHOW_BLOGS) pages["/blogs"] = { title: "Netting Guides & Blog | Nets Unlimited", description: "Practical guides on planning, choosing, and maintaining rope, netting, and cable systems for zoos, waterparks, play areas, handrails, and sports facilities." };
+if (SHOW_BLOGS) for (const post of blogPosts) pages[`/blogs/${post.slug}`] = { title: post.metaTitle, description: post.description };
 
 const notFound: PageSEO = { title: "Page Not Found | Nets Unlimited", description: "The requested page could not be found.", noindex: true };
 const gonePage: PageSEO = { title: "Page Removed | Nets Unlimited", description: "This page from our old website has been permanently removed.", noindex: true };

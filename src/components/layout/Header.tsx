@@ -1,3 +1,4 @@
+import { SHOW_BLOGS } from "../../data/siteFlags";
 import { useState, useEffect } from "react";
 import { Link, useLocation } from "react-router";
 import { ChevronDown, Menu, X } from "lucide-react";
@@ -124,7 +125,7 @@ export default function Header() {
 
         {/* Desktop nav */}
         <nav className="hidden lg:flex items-center gap-6">
-          {["Home", "Services", "About", "Blogs"].map((item) => {
+          {["Home", "Services", "About", ...(SHOW_BLOGS ? ["Blogs"] : [])].map((item) => {
             const to = item === "Home" ? "/" : item === "Blogs" ? "/blogs/" : `/${item.toLowerCase()}/`;
             return (
               <Link
@@ -175,7 +176,7 @@ export default function Header() {
               { label: "Home", to: "/" },
               { label: "Services", to: "/services/" },
               { label: "About", to: "/about/" },
-              { label: "Blogs", to: "/blogs/" },
+              ...(SHOW_BLOGS ? [{ label: "Blogs", to: "/blogs/" }] : []),
               { label: "Contact", to: "/contact/" },
             ].map((l) => (
               <Link

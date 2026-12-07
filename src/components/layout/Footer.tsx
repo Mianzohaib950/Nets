@@ -1,3 +1,4 @@
+import { SHOW_BLOGS } from "../../data/siteFlags";
 import { Link } from "react-router";
 import {
   Asterisk,
@@ -135,7 +136,7 @@ export default function Footer() {
                 { label: "About Us", to: "/about/" },
                 { label: "Contact", to: "/contact/" },
                 { label: "Gallery Index", to: "/gallery/" },
-                { label: "Blogs", to: "/blogs/" },
+                ...(SHOW_BLOGS ? [{ label: "Blogs", to: "/blogs/" }] : []),
               ].map((l) => (
                 <li key={l.to}>
                   <Link

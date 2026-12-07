@@ -1,3 +1,4 @@
+import { SHOW_BLOGS } from "../../data/siteFlags";
 import { Link, useLocation } from "react-router";
 import { applicationContent } from "../../data/applicationContent";
 import { FaqSection, InlineLink } from "../services/ServiceDetailPage";
@@ -134,7 +135,7 @@ export default function ApplicationPage({
       {content && (
         <>
           <FaqSection heading={`${heading} FAQs`} items={content.faqs} />
-          {content.guide && (
+          {SHOW_BLOGS && content.guide && (
             <div className="bg-secondary pb-16 -mt-8 md:-mt-12">
               <p className="max-w-[960px] mx-auto px-6 text-foreground/75">
                 Further reading: <InlineLink to={content.guide.to}>{content.guide.title}</InlineLink>
