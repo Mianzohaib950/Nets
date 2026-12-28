@@ -24,6 +24,10 @@ import waterparkPoolSlides from "../imports/waterpark-hero-waterslide-pool.webp"
 // Client copy rules (23 Nov 2026): serial comma in every list of three or more,
 // and inspection reports are "for your records", never "for your insurer".
 //
+// Client copy rules (blog review, Dec 2026): Nets Unlimited speaks as the
+// authority. Do not cite or name other companies or their projects (only law and
+// safety standards such as OSHA). Do not tie spiderweb nets to waterparks.
+//
 // Publishing rule (playbook section 3): a named Nets Unlimited expert must
 // fact-check and approve each post before it goes live.
 
@@ -60,8 +64,6 @@ const p = "mb-5";
 const OSHA_1926_502 = "https://www.law.cornell.edu/cfr/text/29/1926.502";
 const OSHA_1926_501 = "https://www.law.cornell.edu/cfr/text/29/1926.501";
 const OSHA_1926_105 = "https://www.law.cornell.edu/cfr/text/29/1926.105";
-const PLAYCORE_INSPECTIONS = "https://www.playcore.com/news/playground-maintenance-the-process-and-when-to-perform-inspections";
-const ASSDA_TARONGA = "https://assda.asn.au/blog/249-chimpanzee-sanctuary";
 
 export const blogPosts: BlogPost[] = [
   {
@@ -70,8 +72,7 @@ export const blogPosts: BlogPost[] = [
     metaTitle: "How Often Should Play Nets Be Inspected? | Nets Unlimited",
     description: "An inspection schedule for climbing nets, rope tunnels, and spiderweb nets: daily or weekly checks plus detailed quarterly or semi-annual inspections.",
     category: "Inspection & Maintenance",
-    published: "2026-11-18",
-    updated: "2026-11-26",
+    published: "2026-10-02",
     readMinutes: 6,
     image: { src: "/images/play-elements/play18.webp", alt: "Children playing on a rope spiderweb net at a commercial play area", gallery: true, width: 1600, height: 1200 },
     excerpt: "Quick visual checks every day or week, plus a detailed inspection every quarter or six months. Here is what to check on rope play nets and when to call a specialist.",
@@ -79,8 +80,8 @@ export const blogPosts: BlogPost[] = [
       <>
         Commercial play nets need two kinds of inspection: a quick visual check that staff do daily or weekly, and a
         detailed hands-on inspection that is usually done quarterly or semi-annually. Busy, outdoor, or vandalism-prone
-        sites sit at the more frequent end. This guide is for operators of zoos, waterparks, parks, and family fun centers
-        with rope climbs, tunnels, and spiderweb nets.
+        sites sit at the more frequent end. This guide is for operators of zoos, parks, and family fun centers with rope
+        climbs, tunnels, and spiderweb nets.
       </>
     ),
     takeaways: [
@@ -96,17 +97,14 @@ export const blogPosts: BlogPost[] = [
         body: (
           <>
             <p className={p}>
-              Playground maker <ExtLink href={PLAYCORE_INSPECTIONS}>PlayCore</ExtLink> splits playground inspections into
-              two tiers. High-frequency inspections are "often performed daily or weekly" and look for conditions that
-              change with use and weather. Low-frequency inspections are "often performed quarterly or semi-annually" and
-              look in depth at wear on the equipment itself. PlayCore adds that the right frequency depends on "equipment
-              age, use, and materials."
+              We recommend two tiers of inspection. High-frequency checks, done daily or weekly, look for conditions that
+              change with use and weather. Detailed inspections, done quarterly or semi-annually, look in depth at wear on
+              the structure itself. The right frequency depends on the age, use, and materials of your equipment.
             </p>
             <p>
-              Rope and net elements fit this model well. A quick daily or weekly walk-around catches the obvious problems
-              early. A detailed quarterly or semi-annual inspection catches slow wear that a walk-around misses. It is
-              the same approach we use for the <BlogLink to="/applications/play/">rope play systems</BlogLink> we build
-              and maintain.
+              A quick daily or weekly walk-around catches the obvious problems early. A detailed quarterly or semi-annual
+              inspection catches slow wear that a walk-around misses. It is the schedule we recommend for the{" "}
+              <BlogLink to="/applications/play/">rope play systems</BlogLink> we build and maintain.
             </p>
           </>
         ),
@@ -116,7 +114,7 @@ export const blogPosts: BlogPost[] = [
         heading: "What makes a site need more frequent checks?",
         body: (
           <ul className="list-disc pl-6 space-y-2">
-            <li><strong>Heavy use.</strong> A spiderweb net at a busy <BlogLink to="/applications/waterpark/">waterpark</BlogLink> takes far more load in a season than one at a quiet nature center.</li>
+            <li><strong>Heavy use.</strong> A spiderweb net at a busy <BlogLink to="/applications/zoo/">zoo</BlogLink> takes far more load in a season than one at a quiet nature center.</li>
             <li><strong>Outdoor exposure.</strong> Sun, heat, and water all age synthetic rope and fittings.</li>
             <li><strong>Vandalism.</strong> Cut strands and loosened hardware need to be caught the same day.</li>
             <li><strong>Age and material.</strong> Older nets and lighter materials need closer watching than new nets and stainless steel.</li>
@@ -160,9 +158,9 @@ export const blogPosts: BlogPost[] = [
         heading: "Why do inspection records matter?",
         body: (
           <p>
-            PlayCore says reports detailing inspections, maintenance, and repairs "need to be completed for all types of
-            inspections and maintenance," and filed somewhere they can be found. Those records show that the equipment is
-            looked after, and they tell you when a net is close to the end of its life so you can budget for it. After
+            Keep a written record of every inspection, maintenance visit, and repair, and file it where it can be found.
+            Those records show that the equipment is looked after, and they tell you when a net is close to the end of its
+            life so you can budget for it. After
             every onsite inspection, Nets Unlimited provides a written report that records what we checked, what we found,
             and what we recommend, which you can keep for your records.
           </p>
@@ -175,8 +173,7 @@ export const blogPosts: BlogPost[] = [
           <>
             <p className={p}>
               Call a specialist when a daily check finds damage you cannot judge, when a net has not had a detailed
-              inspection in the last six months, or before your busy season starts. PlayCore also recommends an audit by a
-              Certified Playground Safety Inspector (CPSI) for new equipment or a new safety program.
+              inspection in the last six months, or before your busy season starts.
             </p>
             <p>
               Our team has over 75 years of combined experience. If a net needs repair, we can often fix it during the
@@ -194,9 +191,7 @@ export const blogPosts: BlogPost[] = [
       { question: "Can you inspect play nets installed by another company?", answer: "Yes. We inspect existing net structures whoever installed them, and provide a written report after every onsite inspection." },
       { question: "Can damaged netting be repaired during the inspection?", answer: "In many cases, yes. Small repairs can often be done during the inspection; bigger work is scheduled separately or covered by a maintenance plan." },
     ],
-    sources: [
-      { label: "PlayCore: Playground maintenance, the process and when to perform inspections", url: PLAYCORE_INSPECTIONS },
-    ],
+    sources: [],
     cta: { heading: "Book a play net inspection", body: "Get a clear, written picture of the condition of your nets.", label: "Book an Inspection", to: "/contact/" },
   },
   {
@@ -205,8 +200,7 @@ export const blogPosts: BlogPost[] = [
     metaTitle: "Rope Netting vs Stainless Mesh Handrails | Nets Unlimited",
     description: "How hand-woven stainless steel mesh, handwoven rope, and machine-knotted netting compare for handrail infill: lifespan, look, upkeep, and budget.",
     category: "Handrails",
-    published: "2026-11-18",
-    updated: "2026-11-26",
+    published: "2026-10-08",
     readMinutes: 5,
     image: { src: handrailStainless, alt: "Hand-woven stainless steel mesh handrail infill on a walkway", width: 1600, height: 1200 },
     excerpt: "Stainless steel mesh lasts longest and keeps views open. Rope brings warmth and theming. Machine-knotted netting stretches the budget on long runs. Here is how to choose.",
@@ -237,11 +231,9 @@ export const blogPosts: BlogPost[] = [
               open, it also keeps sightlines clear, which helps a walkway or overlook feel more open.
             </p>
             <p>
-              Grade matters near water. For the chimpanzee enclosure at{" "}
-              <ExtLink href={ASSDA_TARONGA}>Taronga Zoo</ExtLink>, the project team chose blackened grade 316 stainless
-              mesh, and the architect noted that stainless steel "will have a longer life in the aggressive south-facing
-              coastal environment." If your handrail is near a pool, misting system, or the coast, ask your supplier about
-              grade 316. We use the same mesh for <BlogLink to="/applications/zoo/">zoo exhibits and aviaries</BlogLink>.
+              Grade matters near water. If your handrail is near a pool, misting system, or the coast, ask us about grade
+              316 stainless steel. We use the same hand-woven mesh for{" "}
+              <BlogLink to="/applications/zoo/">zoo exhibits and aviaries</BlogLink>.
             </p>
           </>
         ),
@@ -300,7 +292,7 @@ export const blogPosts: BlogPost[] = [
           <p>
             Every handrail is a safety feature first. Before ordering, confirm the guard and handrail requirements for your
             site with your local building code and your engineer, including opening sizes and load requirements. Then
-            share your drawings, lengths, and post layout with your netting supplier so the infill is made to fit. Our
+            send us your drawings, lengths, and post layout so the infill is made to fit. Our
             team can also <BlogLink to="/services/">review drawings at the design stage</BlogLink>, while changes are
             still easy to make.
           </p>
@@ -312,9 +304,7 @@ export const blogPosts: BlogPost[] = [
       { question: "Do you install handrails outside Arizona?", answer: "Yes. We are based in Phoenix and fabricate and install handrail systems across the United States." },
       { question: "Is stainless steel mesh more expensive than rope?", answer: "Usually, yes, but it often lasts 15 years or more with little maintenance, so the cost over its life can be lower." },
     ],
-    sources: [
-      { label: "ASSDA: Taronga Zoo chimpanzee sanctuary stainless steel mesh", url: ASSDA_TARONGA },
-    ],
+    sources: [],
     cta: { heading: "Planning a handrail project?", body: "Send us your drawings or measurements and we will recommend the right infill.", label: "Request a Quote", to: "/contact/" },
   },
   {
@@ -323,8 +313,7 @@ export const blogPosts: BlogPost[] = [
     metaTitle: "Zoo Aviary & Enclosure Mesh Size Guide | Nets Unlimited",
     description: "How to choose mesh size, material, and finish for zoo aviaries and enclosures: size to the smallest animal, pick the stainless grade, plan for visibility.",
     category: "Zoos & Aviaries",
-    published: "2026-11-18",
-    updated: "2026-11-26",
+    published: "2026-10-15",
     readMinutes: 6,
     image: { src: "/images/zoos/zoo17.webp", alt: "Large walk-through aviary with a stainless steel mesh canopy", gallery: true, width: 1600, height: 1200 },
     excerpt: "Size the mesh to the smallest animal, choose stainless steel for long life, and consider a blackened finish for visibility. A practical guide for zoo planners.",
@@ -354,9 +343,8 @@ export const blogPosts: BlogPost[] = [
               the smallest juvenile, and the reach of hands and feet through the mesh.
             </p>
             <p>
-              Mesh sizes quoted online vary a lot from supplier to supplier, so treat any single number with caution. The
-              right opening for your species should come from your animal care team and the standards that apply to your
-              facility, then be built into the drawings before fabrication starts. That is where our{" "}
+              There is no one mesh size that suits every species. The right opening comes from your animal care team and
+              the standards that apply to your facility, and it is built into the drawings before fabrication starts. That is where our{" "}
               <BlogLink to="/services/">netting design and consultation</BlogLink> helps most.
             </p>
           </>
@@ -374,10 +362,8 @@ export const blogPosts: BlogPost[] = [
               follow rockwork, trees, and curved frames.
             </p>
             <p>
-              Grade matters in wet or coastal settings. The chimpanzee enclosure at{" "}
-              <ExtLink href={ASSDA_TARONGA}>Taronga Zoo</ExtLink> used 770 m² of 3 mm blackened grade 316 stainless steel
-              mesh, and the architect said the stainless steel "will have a longer life in the aggressive south-facing
-              coastal environment." See our <BlogLink to="/applications/zoo/">zoo and aquarium netting</BlogLink> work for
+              Grade matters in wet or coastal settings, so near pools, misting systems, or the coast, ask us about grade 316
+              stainless steel. See our <BlogLink to="/applications/zoo/">zoo and aquarium netting</BlogLink> work for
               examples.
             </p>
           </>
@@ -395,8 +381,7 @@ export const blogPosts: BlogPost[] = [
         heading: "How do you keep the view clear for visitors?",
         body: (
           <p>
-            Visitors should notice the animals, not the mesh. At Taronga, the stainless steel mesh "was blackened using an
-            electrolytic process to increase transparency of the enclosure." A darker finish, a thinner cable where the
+            Visitors should notice the animals, not the mesh. A darker finish, a thinner cable where the
             loads allow, and careful placement of frames and attachment points all help the mesh disappear from the
             visitor's view.
           </p>
@@ -433,9 +418,7 @@ export const blogPosts: BlogPost[] = [
       { question: "Can you replace mesh on an existing exhibit?", answer: "Yes. We can assess what you already have and advise on repair, reuse, or replacement before you commit to a new build." },
       { question: "Do you work with zoos outside Arizona?", answer: "Yes. We are based in Phoenix and work with zoos and aquariums across the United States." },
     ],
-    sources: [
-      { label: "ASSDA: Taronga Zoo chimpanzee sanctuary stainless steel mesh", url: ASSDA_TARONGA },
-    ],
+    sources: [],
     cta: { heading: "Planning an aviary or enclosure?", body: "Talk to our team while your project is still on paper, when changes cost the least.", label: "Request a Consultation", to: "/contact/" },
   },
   {
@@ -444,8 +427,7 @@ export const blogPosts: BlogPost[] = [
     metaTitle: "Golf Barrier Netting Planning Guide | Nets Unlimited",
     description: "How to plan golf course and driving range barrier netting: what sets the height, choosing mesh, pole spacing and soil, and keeping the barrier unobtrusive.",
     category: "Golf & Sport",
-    published: "2026-11-18",
-    updated: "2026-11-26",
+    published: "2026-10-30",
     readMinutes: 5,
     image: { src: golfHero, alt: "Golf containment barrier netting along a course", width: 1600, height: 1200 },
     excerpt: "Height comes from where stray balls land, mesh from the ball size, and poles from the site's soil and wind. A planning guide for courses and driving ranges.",
@@ -458,7 +440,7 @@ export const blogPosts: BlogPost[] = [
     ),
     takeaways: [
       "Height and length come from where stray balls land, not from a standard number.",
-      "Heights vary widely by site; one public bid called for 40 ft along the sides and 60 ft at the front.",
+      "Heights vary widely by site, and can differ from one side of a range to another.",
       "Use UV-stabilized mesh sized to stop golf balls, with rope-reinforced borders.",
       "Poles and footings depend on soil and wind, so ask for soil reports early.",
     ],
@@ -474,10 +456,7 @@ export const blogPosts: BlogPost[] = [
               land and how high they are when they cross the boundary.
             </p>
             <p>
-              Real projects show how much heights vary. A{" "}
-              <ExtLink href="https://www.bidnetdirect.com/texas/solicitations/open-bids/statewide/Barrier-netting-at-Grey-Rock-Golf-course-driving-range/906870854">public bid</ExtLink>{" "}
-              for barrier netting at the Grey Rock Golf Course driving range in Texas called for netting 40 feet high along
-              two sides and 60 feet high in front of the maintenance area. Your site may need more or less. Our{" "}
+              Heights vary a great deal from one course to the next, and often from one side of a range to another. Our{" "}
               <BlogLink to="/applications/sport/">golf and sports netting</BlogLink> team can help you work out the right
               height for yours.
             </p>
@@ -489,10 +468,8 @@ export const blogPosts: BlogPost[] = [
         heading: "Which mesh stops a golf ball?",
         body: (
           <p>
-            The mesh opening has to be smaller than a golf ball, and the material has to survive years of sun. Sport
-            Systems Canada, for example, lists its golf barrier netting as black polyester with a 1.06 inch square mesh and
-            2.1 mm twine, UV stabilized, with all four borders sewn with rope. Whatever you choose, ask for UV-stabilized
-            twine and reinforced borders, since the edges take the most load. We{" "}
+            The mesh opening has to be smaller than a golf ball, and the material has to survive years of sun. We
+            recommend UV-stabilized twine and reinforced borders, since the edges take the most load. We{" "}
             <BlogLink to="/services/">fabricate barrier netting</BlogLink> to the size each site needs.
           </p>
         ),
@@ -509,11 +486,9 @@ export const blogPosts: BlogPost[] = [
         heading: "How are the poles and footings designed?",
         body: (
           <p>
-            A tall net acts like a sail, so wind load drives the pole and footing design. For general outdoor netting,{" "}
-            Sport Systems Canada says it uses
-            Class A poles between 35 and 45 feet tall, typically spaced 45 to 50 feet on center, and asks whether soil
-            reports are available for the area. For a golf barrier, have the pole sizes, spacing, and footings engineered
-            for your height, wind, and soil before anything is ordered.
+            A tall net acts like a sail, so wind load drives the pole and footing design. Soil matters just as much, so
+            share any soil reports for the area early. Have the pole sizes, spacing, and footings engineered for your
+            height, wind, and soil before anything is ordered.
           </p>
         ),
       },
@@ -548,10 +523,7 @@ export const blogPosts: BlogPost[] = [
       { question: "Can you replace netting on existing poles?", answer: "Often, yes, if the poles are sound and suit the new netting. We check the poles and attachments before recommending reuse." },
       { question: "Do you build batting cages and court netting too?", answer: "Yes. We also build baseball batting cages, ballpark barrier netting, and sport court containment netting." },
     ],
-    sources: [
-      { label: "BidNet Direct: Barrier netting at Grey Rock Golf Course driving range (public bid)", url: "https://www.bidnetdirect.com/texas/solicitations/open-bids/statewide/Barrier-netting-at-Grey-Rock-Golf-course-driving-range/906870854" },
-      { label: "Sport Systems Canada: The ultimate guide to custom netting barriers", url: "https://www.sportsystemscanada.com/netting-guide/" },
-    ],
+    sources: [],
     cta: { heading: "Stray balls leaving your course?", body: "Tell us about your site and we will plan a barrier that works and blends in.", label: "Request a Quote", to: "/contact/" },
   },
 
@@ -565,7 +537,7 @@ export const blogPosts: BlogPost[] = [
     metaTitle: "Debris Netting vs Safety Netting | Nets Unlimited",
     description: "Debris netting catches tools and materials; a personnel safety net catches people. What OSHA 1926.502 requires for safety nets, and when one system can do both.",
     category: "Safety Netting",
-    published: "2026-11-26",
+    published: "2026-11-05",
     readMinutes: 6,
     image: { src: fallDebrisNetting, alt: "Fall and debris netting installed along the open sides of a multi-level stairwell", width: 2360, height: 1306 },
     excerpt: "A personnel safety net is built and tested to catch a falling person. Debris netting is built to catch tools and materials. Here is how they differ and what OSHA requires.",
@@ -723,7 +695,7 @@ export const blogPosts: BlogPost[] = [
     metaTitle: "Knotted vs Knotless Netting | Nets Unlimited",
     description: "How knotted and knotless netting compare on cost, repair, feel, and strength, and which suits sports barriers, safety nets, and play.",
     category: "Materials",
-    published: "2026-11-26",
+    published: "2026-11-12",
     readMinutes: 5,
     image: { src: baseballBarrierNetting, alt: "Tall barrier netting on poles beside a baseball field", width: 1600, height: 1200 },
     excerpt: "Knotted netting is usually cheaper and easier to repair on site. Knotless netting is smoother to the touch. Which is stronger depends on how the net is made.",
@@ -762,17 +734,14 @@ export const blogPosts: BlogPost[] = [
         body: (
           <>
             <p className={p}>
-              The honest answer is that it depends. Some suppliers say knots weaken a strand; others say knotless
-              crossings are the weak point. Both sides quote figures, and they rarely compare like with like. Strength
-              really comes from the fiber, the twine or rope diameter, the mesh size, how well the crossings are made, and
+              It depends on how the net is made, not simply on whether it has knots. Strength really comes from the fiber, the twine or rope diameter, the mesh size, how well the crossings are made, and
               how the net is hung and loaded.
             </p>
             <p>
               What matters more is that the mesh holds its shape. For construction safety nets,{" "}
               <ExtLink href={OSHA_1926_502}>OSHA 1926.502(c)(7)</ExtLink> requires that "all mesh crossings shall be
-              secured to prevent enlargement of the mesh opening." That applies to knotted and knotless nets alike. When
-              you compare quotes, ask for the breaking strength of the actual net being offered, not a general claim about
-              knots.
+              secured to prevent enlargement of the mesh opening." That applies to knotted and knotless nets alike. Judge a
+              net by the breaking strength of that specific net, not by a general claim about knots.
             </p>
           </>
         ),
@@ -839,7 +808,7 @@ export const blogPosts: BlogPost[] = [
     metaTitle: "Waterpark Netting: Repair or Replace? | Nets Unlimited",
     description: "How to tell whether worn waterpark rope netting needs repair or full replacement, what wears it out, and how to plan replacement during the off-season.",
     category: "Waterparks",
-    published: "2026-11-26",
+    published: "2026-11-18",
     readMinutes: 5,
     image: { src: waterparkRopeNetting, alt: "Knotted rope netting handrail along a waterpark walkway beside a pool", width: 1600, height: 900 },
     excerpt: "Repair local damage; replace when wear is spread across the net. What wears waterpark rope out, the signs to look for, and how to plan the work for the off-season.",
@@ -964,9 +933,8 @@ export const blogPosts: BlogPost[] = [
             <p>
               After every onsite inspection, you get a written report that records what we checked, what we found, and
               what we recommend, which you can keep for your records. Small repairs can often be made during the
-              inspection. Between detailed inspections, staff checks matter too:{" "}
-              <ExtLink href={PLAYCORE_INSPECTIONS}>PlayCore</ExtLink> notes that high-frequency inspections are often
-              performed daily or weekly and look at conditions caused by "use, weather, and/or vandalism."{" "}
+              inspection. Between detailed inspections, staff checks matter too:
+              we recommend daily or weekly visual checks for damage from use, weather, or vandalism.{" "}
               <BlogLink to="/contact/">Book a site survey</BlogLink> before you set next season's budget.
             </p>
           </>
@@ -978,9 +946,7 @@ export const blogPosts: BlogPost[] = [
       { question: "Can you inspect netting installed by another company?", answer: "Yes. We inspect existing net structures whoever installed them, and provide a written report after every onsite inspection." },
       { question: "When is the best time to replace waterpark netting?", answer: "During the off-season. Inspect at the end of the season, then order early so the new nets can be made and installed before the park reopens." },
     ],
-    sources: [
-      { label: "PlayCore: Playground maintenance, the process and when to perform inspections", url: PLAYCORE_INSPECTIONS },
-    ],
+    sources: [],
     cta: { heading: "Planning next season's netting work?", body: "Book an inspection now and get a written report before you set the budget.", label: "Book an Inspection", to: "/contact/" },
   },
   {
@@ -989,7 +955,7 @@ export const blogPosts: BlogPost[] = [
     metaTitle: "Types of Rope Bridges for Playgrounds | Nets Unlimited",
     description: "Stationary, suspension, moving, V-bridge, net bridge, and rope tunnel: the main types of rope bridges for playgrounds and parks, and how to choose.",
     category: "Rope Bridges",
-    published: "2026-11-26",
+    published: "2026-12-03",
     readMinutes: 6,
     image: { src: tropicalRopeBridge, alt: "Rope bridge with netting sides crossing through a tropical landscape", width: 1600, height: 1200 },
     excerpt: "From solid-deck bridges to wobbly suspension bridges and rope tunnels, here are the main types of rope bridges and what each one suits.",
@@ -1083,7 +1049,7 @@ export const blogPosts: BlogPost[] = [
               <li><strong>Span and anchors:</strong> the distance and what the bridge attaches to (towers, posts, trees, or rockwork) drive the structural design.</li>
               <li><strong>Height and side netting:</strong> how high the bridge is above the ground sets how enclosed the sides need to be.</li>
               <li><strong>Materials:</strong> rope for warmth and theming, or stainless steel mesh for a modern look. Outdoors, choose a rope built for long service life, such as our NU-Line rope.</li>
-              <li><strong>Inspection:</strong> plan how the bridge will be inspected once it is open. <ExtLink href={PLAYCORE_INSPECTIONS}>PlayCore</ExtLink> describes quick checks "often performed daily or weekly" and in-depth inspections "often performed quarterly or semi-annually."</li>
+              <li><strong>Inspection:</strong> plan how the bridge will be inspected once it is open. We recommend quick checks daily or weekly and in-depth inspections quarterly or semi-annually.</li>
             </ul>
             <p>
               For play equipment in the United States, designers commonly work to ASTM F1487 and the CPSC Public
@@ -1113,9 +1079,7 @@ export const blogPosts: BlogPost[] = [
       { question: "What is a wobbly bridge?", answer: "A wobbly bridge is a common name for a suspension or moving bridge, where the walking path moves or clatters underfoot." },
       { question: "Can a rope bridge handle two-way traffic?", answer: "It depends on the type. Stationary bridges can be built wide enough for two-way traffic. One-way and V-bridges are usually too narrow, so they are planned for one direction." },
     ],
-    sources: [
-      { label: "PlayCore: Playground maintenance, the process and when to perform inspections", url: PLAYCORE_INSPECTIONS },
-    ],
+    sources: [],
     cta: { heading: "Planning a rope bridge?", body: "Share your site, span, and who will use it, and we will help you choose the right bridge.", label: "Request a Consultation", to: "/contact/" },
   },
 
@@ -1130,7 +1094,7 @@ export const blogPosts: BlogPost[] = [
     metaTitle: "Rope Play Structure Cost: 2027 Guide | Nets Unlimited",
     description: "What drives commercial rope play structure cost: size, rope or cable, steel frame, height, and theming, plus installation, inspection, and how to get a quote.",
     category: "Play & Planning",
-    published: "2026-12-04",
+    published: "2026-12-10",
     readMinutes: 7,
     image: { src: playNetTower, alt: "Custom rope climbing net tower and net tunnel inside a commercial play facility", width: 1600, height: 1200 },
     excerpt: "Every rope play structure is custom made, so there is no standard price. Here is what moves the cost, what is included, and what to prepare so your quote is accurate.",
@@ -1178,8 +1142,7 @@ export const blogPosts: BlogPost[] = [
             <p className={p}>
               We do not give a single price range here, because it would mislead you. A compact spiderweb net for a small
               space and a multi-level obstacle course with tunnels and towers are different projects, and each is designed
-              and made to order. Be careful with any guide that quotes one range without knowing the size, height, and
-              materials.
+              and made to order. A realistic price depends on knowing the size, height, and materials.
             </p>
             <p>
               What we can do is give you a written quote once we know your space and goals. You do not need finished
@@ -1231,9 +1194,8 @@ export const blogPosts: BlogPost[] = [
               that gets built.
             </p>
             <p>
-              Inspection is a running cost that belongs in your budget from the start.{" "}
-              <ExtLink href={PLAYCORE_INSPECTIONS}>PlayCore</ExtLink> describes quick checks "often performed daily or
-              weekly" and in-depth inspections "often performed quarterly or semi-annually." Our guide to{" "}
+              Inspection is a running cost that belongs in your budget from the start. We recommend quick checks daily or
+              weekly and in-depth inspections quarterly or semi-annually. Our guide to{" "}
               <BlogLink to="/blogs/how-often-inspect-commercial-play-nets/">how often play nets should be inspected</BlogLink>{" "}
               explains what each check covers, and our <BlogLink to="/services/">inspection and maintenance services</BlogLink>{" "}
               include a written report for your records.
@@ -1290,9 +1252,7 @@ export const blogPosts: BlogPost[] = [
       { question: "Which play element works best in a small space?", answer: "A spiderweb net is a good choice where space is limited, because it offers the climbing and sensory benefits of larger elements in a compact footprint." },
       { question: "Can you inspect and repair a play structure after it is installed?", answer: "Yes. We offer onsite inspections with a written report, and we can repair netting during the inspection or through a maintenance plan." },
     ],
-    sources: [
-      { label: "PlayCore: Playground maintenance, the process and when to perform inspections", url: PLAYCORE_INSPECTIONS },
-    ],
+    sources: [],
     cta: { heading: "Get a quote for your play structure", body: "Share your space, height, and goals, and we will put together a written quote.", label: "Get a Quote", to: "/contact/" },
   },
   {
@@ -1301,7 +1261,7 @@ export const blogPosts: BlogPost[] = [
     metaTitle: "UV Resistant Netting for Waterparks | Nets Unlimited",
     description: "UV resistant netting guide for waterparks and outdoor venues: how sun, chlorine, and heat wear netting, how materials compare, and when to inspect or replace.",
     category: "Materials",
-    published: "2026-12-04",
+    published: "2026-12-16",
     readMinutes: 6,
     image: { src: waterparkPoolSlides, alt: "Rope netting fence beside a waterpark pool in full sun with slide towers behind", width: 2560, height: 1920 },
     excerpt: "Sun, chlorine, and heat wear every netting material. Here is how they do it, how common materials compare, and how to judge what will last at your venue.",
@@ -1315,8 +1275,8 @@ export const blogPosts: BlogPost[] = [
     ),
     takeaways: [
       "Sun, heat, chlorinated water, and guest traffic all wear outdoor netting, and they work together.",
-      "Ask whether the fiber is UV stabilized and what material it is, in writing, before you compare prices.",
-      "Stainless steel is not weakened by sun the way fibers are, but near chlorinated pools you should ask which grade is offered.",
+      "Confirm the material and UV stabilization of a net before you compare prices.",
+      "Stainless steel is not weakened by sun the way fibers are, but near chlorinated pools the grade matters.",
       "Judge a net by regular inspection, not by age alone, and count inspection and replacement in the total cost.",
     ],
     sections: [
@@ -1339,23 +1299,23 @@ export const blogPosts: BlogPost[] = [
         body: (
           <>
             <p className={p}>
-              No single material is best everywhere. Use this table as a starting point for the questions to ask a
-              supplier, and ask for the exact material and specification being offered.
+              No single material is best everywhere. Use this table as a starting point, and confirm the exact material and
+              specification before you order.
             </p>
             <BlogTable
-              head={["", "How it handles sun and water", "What to ask"]}
+              head={["", "How it handles sun and water", "What to confirm"]}
               rows={[
-                ["Polyester", "Commonly used outdoors, and many versions are made for sun exposure", "Is it UV stabilized, and what is the breaking strength?"],
-                ["HDPE (polyethylene)", "Widely used for barrier netting, and relies on UV stabilizers added to the fiber", "Which UV treatment is used, and for how much exposure?"],
-                ["Stainless steel", "Sunlight does not weaken it the way it weakens fiber, and it resists vandalism and pests better than synthetic products", "Which grade is it, and is it suited to air and water around chlorinated pools?"],
-                ["Long-life rope", "Our NU-Line rope has a service life far greater than traditional manila or other synthetic options", "What is the rope made of, and how has it performed in similar sites?"],
+                ["Polyester", "Commonly used outdoors, and many versions are made for sun exposure", "UV stabilization and breaking strength"],
+                ["HDPE (polyethylene)", "Widely used for barrier netting, and relies on UV stabilizers added to the fiber", "The UV treatment and the exposure it is made for"],
+                ["Stainless steel", "Sunlight does not weaken it the way it weakens fiber, and it resists vandalism and pests better than synthetic products", "The grade, especially around chlorinated pools"],
+                ["Long-life rope", "Our NU-Line rope has a service life far greater than traditional manila or other synthetic options", "The rope material and its record on similar sites"],
               ]}
             />
             <p>
               Stainless steel handrail nets often last 15 years or more indoors and out. For waterpark rope, we use NU-Line
               rope when we replace old rope and net on{" "}
               <BlogLink to="/applications/waterpark/">waterpark attractions</BlogLink>. How long a particular net lasts
-              still depends on the site, so treat any lifespan claim as a reason to ask for project examples.
+              still depends on the site, so ask us about projects with conditions like yours.
             </p>
           </>
         ),
@@ -1374,7 +1334,7 @@ export const blogPosts: BlogPost[] = [
           <>
             <p className={p}>
               UV stabilizers are additives mixed into the fiber to slow the damage sunlight does to it. Ask for
-              UV-stabilized twine or rope, and ask the supplier to confirm it in writing for the product you are buying.
+              UV-stabilized twine or rope, and confirm it for the exact product you are ordering.
             </p>
             <p>
               Fading is the visible sign of sun exposure. A faded net is not automatically a weak net, so do not replace
@@ -1392,7 +1352,7 @@ export const blogPosts: BlogPost[] = [
           <p>
             Constant wet and dry cycles, treated water, and splash all add to wear. Look at the whole system, not just the
             netting: fittings, lashings, and anchors often wear first. If you choose stainless steel near a chlorinated
-            pool, ask which grade is proposed and how it has performed in similar settings. When you are deciding whether
+            pool, talk to us about which grade suits the site. When you are deciding whether
             a worn net needs fixing or replacing, see our guide to{" "}
             <BlogLink to="/blogs/waterpark-netting-repair-or-replace/">repairing or replacing waterpark netting</BlogLink>,
             and browse the <BlogLink to="/gallery/waterparks/">waterparks gallery</BlogLink> for examples.
@@ -1405,9 +1365,8 @@ export const blogPosts: BlogPost[] = [
         body: (
           <>
             <p className={p}>
-              <ExtLink href={PLAYCORE_INSPECTIONS}>PlayCore</ExtLink> describes quick checks "often performed daily or
-              weekly" for conditions caused by "use, weather, and/or vandalism," and in-depth inspections "often
-              performed quarterly or semi-annually." Our guide to{" "}
+              We recommend quick daily or weekly checks for damage from use, weather, or vandalism, and in-depth
+              inspections quarterly or semi-annually. Our guide to{" "}
               <BlogLink to="/blogs/how-often-inspect-commercial-play-nets/">inspecting commercial play nets</BlogLink>{" "}
               turns that into a schedule. For waterparks, add a detailed inspection at the end of the season, while any
               problems are still visible.
@@ -1434,8 +1393,8 @@ export const blogPosts: BlogPost[] = [
               season usually costs more than one planned for the off-season.
             </p>
             <p>
-              When you compare quotes, ask each supplier for the same things: material, UV treatment, expected inspection
-              schedule, and what repair and replacement look like. We inspect existing nets whoever installed them and
+              Before you choose a net, look at the material, UV treatment, inspection schedule, and what repair and
+              replacement will involve. We inspect existing nets whoever installed them and
               give you a written report for your records.{" "}
               <BlogLink to="/contact/">Request a netting inspection</BlogLink> or call <PhoneLink />.
             </p>
@@ -1449,9 +1408,7 @@ export const blogPosts: BlogPost[] = [
       { question: "What is the best netting material for a hot climate?", answer: "It depends on the site. Stainless steel is not weakened by sun the way fibers are, and long-life rope such as our NU-Line rope has a far greater service life than traditional manila or other synthetic options. Ask for the exact specification either way." },
       { question: "Can you inspect netting installed by another company?", answer: "Yes. We inspect existing net structures whoever installed them, and provide a written report after every onsite inspection." },
     ],
-    sources: [
-      { label: "PlayCore: Playground maintenance, the process and when to perform inspections", url: PLAYCORE_INSPECTIONS },
-    ],
+    sources: [],
     cta: { heading: "Not sure how your netting is holding up?", body: "Get a written report on the condition of your outdoor netting.", label: "Request an Inspection", to: "/contact/" },
   },
   {
@@ -1460,15 +1417,15 @@ export const blogPosts: BlogPost[] = [
     metaTitle: "Batting Cage Netting: Size, Mesh, Material | Nets Unlimited",
     description: "How to choose batting cage netting: cage size by use, mesh and twine for baseball or softball, material, sun exposure, supports to prevent sag, and upkeep.",
     category: "Golf & Sport",
-    published: "2026-12-04",
+    published: "2026-12-21",
     readMinutes: 7,
     image: { src: battingCages, alt: "Row of batting cages enclosed by barrier netting on poles and cable", width: 2560, height: 1702 },
-    excerpt: "Size the cage for who uses it, choose a mesh smaller than the ball, and ask for the material and UV treatment in writing. A guide for schools, academies, and entertainment centers.",
+    excerpt: "Size the cage for who uses it, choose a mesh smaller than the ball, and confirm the material and UV treatment. A guide for schools, academies, and entertainment centers.",
     intro: (
       <>
         Batting cage netting has to do three things: stop the ball, hold its shape without sagging, and survive the sun and
-        the swings. Choose the cage size for who will use it, a mesh opening smaller than the smallest ball, and a material
-        and UV treatment you have confirmed in writing. This guide is for schools, academies, parks, and entertainment
+        the swings. Choose the cage size for who will use it, a mesh opening smaller than the smallest ball, and a confirmed
+        material and UV treatment. This guide is for schools, academies, parks, and entertainment
         centers planning a new commercial batting cage or replacing a worn net.
       </>
     ),
@@ -1476,7 +1433,7 @@ export const blogPosts: BlogPost[] = [
       "Cage size comes from who hits, how the ball is pitched, and the space you have, not from a single standard.",
       "The mesh opening must be smaller than the smallest ball used. If baseballs and softballs share a cage, size for the baseball.",
       "Thicker twine takes harder hits and wear but adds weight, so the supports must be designed for it.",
-      "Ask for the exact material, UV treatment, and breaking strength in writing, and plan inspection and replacement from day one.",
+      "Confirm the exact material, UV treatment, and breaking strength, and plan inspection and replacement from day one.",
     ],
     sections: [
       {
@@ -1511,8 +1468,8 @@ export const blogPosts: BlogPost[] = [
             </p>
             <p className={p}>
               Twine thickness is the second choice. Thicker twine stands up better to hard-hit balls and repeated impact,
-              but it is heavier and costs more, so the frame and cables have to carry it. Whichever you choose, ask the
-              supplier to put the mesh size, twine diameter, and breaking strength in writing. Our guide to{" "}
+              but it is heavier and costs more, so the frame and cables have to carry it. Whichever you choose, confirm the
+              mesh size, twine diameter, and breaking strength before you order. Our guide to{" "}
               <BlogLink to="/blogs/knotted-vs-knotless-netting/">knotted vs knotless netting</BlogLink> explains why knotted
               netting is common in batting cages: it is cost-effective on large areas and easy to repair.
             </p>
@@ -1527,7 +1484,7 @@ export const blogPosts: BlogPost[] = [
             <p className={p}>
               Batting cage nets are commonly made from HDPE (polyethylene), nylon, or polyester. Each handles sun,
               moisture, and impact differently, and quality varies between products of the same material. Rather than
-              picking a material by name, compare these points for the exact net you are offered:
+              picking a material by name, compare these points for the exact net:
             </p>
             <ul className="list-disc pl-6 space-y-2">
               <li><strong>Material:</strong> exactly which fiber is used.</li>
@@ -1557,9 +1514,8 @@ export const blogPosts: BlogPost[] = [
               where it rubs. A net that is pulled too tight puts extra load on the borders and anchors.
             </p>
             <p>
-              Outdoors, wind acts on the net like a sail, so poles and footings depend on the wind and the soil. Sport
-              Systems Canada, for example, asks whether soil reports are available for the area before specifying poles.
-              Our guide to{" "}
+              Outdoors, wind acts on the net like a sail, so poles and footings depend on the wind and the soil, and any soil
+              reports for the area are worth sharing early. Our guide to{" "}
               <BlogLink to="/blogs/golf-barrier-netting-planning-guide/">planning golf barrier netting</BlogLink> covers the
               same pole and footing questions in more detail, and they apply to a tall batting cage as well.
             </p>
@@ -1601,13 +1557,11 @@ export const blogPosts: BlogPost[] = [
     ],
     faqs: [
       { question: "What size net do I need for a batting cage?", answer: "It depends on who will hit, how balls are pitched, and the space available. Tell us the length, width, and height of the area and we will recommend a layout." },
-      { question: "What mesh size is right for a baseball batting cage?", answer: "The opening must be smaller than the ball. If the cage is also used for softball, size for the smaller baseball. Ask the supplier to confirm the mesh size in writing." },
-      { question: "How thick should batting cage netting be?", answer: "Thicker twine takes hard-hit balls and repeated impact better, but it is heavier and costs more. Ask for the twine diameter and breaking strength of the net you are quoted." },
+      { question: "What mesh size is right for a baseball batting cage?", answer: "The opening must be smaller than the ball. If the cage is also used for softball, size for the smaller baseball." },
+      { question: "How thick should batting cage netting be?", answer: "Thicker twine takes hard-hit balls and repeated impact better, but it is heavier and costs more. We can recommend a twine diameter for how hard the cage will be used." },
       { question: "Can you replace the net on an existing batting cage?", answer: "Yes. We can build new batting cages or replace existing damaged or worn-out nets, from a single indoor cage to multiple cages for an entertainment center." },
     ],
-    sources: [
-      { label: "Sport Systems Canada: The ultimate guide to custom netting barriers", url: "https://www.sportsystemscanada.com/netting-guide/" },
-    ],
+    sources: [],
     cta: { heading: "Planning a batting cage?", body: "Tell us the size, use, and location, and we will quote the netting for your sports facility.", label: "Get a Quote", to: "/contact/" },
   },
   {
@@ -1616,7 +1570,7 @@ export const blogPosts: BlogPost[] = [
     metaTitle: "Decorative Netting for Commercial Spaces | Nets Unlimited",
     description: "Decorative netting for commercial spaces: ceiling canopies, wall panels, atriums, hanging lounges, backdrops, and patios, plus materials, safety, and process.",
     category: "Decor & Design",
-    published: "2026-12-04",
+    published: "2026-12-28",
     readMinutes: 6,
     image: { src: decorNauticalPanel, alt: "White knotted decorative rope netting panel set into a wood and navy nautical-themed interior", width: 1138, height: 646 },
     excerpt: "Seven ways to use rope, cable, and mesh as a design feature, with notes on materials, fire rating, load, and how a custom project runs from design to installation.",
@@ -1685,7 +1639,7 @@ export const blogPosts: BlogPost[] = [
             <p>
               Fire rating needs a specialist. Requirements for interior finishes depend on the building, the use, and your
               local authorities, so ask a fire-protection specialist and your local fire official before you specify a
-              material, and ask the supplier to confirm what the product has been tested for.
+              material, and ask us what the product has been tested for.
             </p>
           </>
         ),
@@ -1734,7 +1688,7 @@ export const blogPosts: BlogPost[] = [
       { question: "What materials can be used for decorative netting?", answer: "Stainless steel and coil mesh give a modern look, while rope can add a jungle, desert, or nautical theme to a space." },
       { question: "Where is decorative rope and netting used?", answer: "We have installed decorative rope and netting in lobbies, restaurants, guest entrances, waterparks, and play areas, as shown in our decor gallery." },
       { question: "Can decorative netting also work as a handrail or barrier?", answer: "Yes. Many of our decorative pieces are also handrails or barriers, such as hand-woven rope handrails that add a high-impact design element." },
-      { question: "Is decorative netting fire rated?", answer: "It depends on the material and the building. Ask a fire-protection specialist and your local fire official, and ask the supplier what the product has been tested for." },
+      { question: "Is decorative netting fire rated?", answer: "It depends on the material and the building. Ask a fire-protection specialist and your local fire official, and ask us what the product has been tested for." },
     ],
     sources: [],
     cta: { heading: "Share your space dimensions for a custom design", body: "Send us the size of your space and a few photos, and we will come back with a design.", label: "Start a Custom Design", to: "/contact/" },

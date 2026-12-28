@@ -82,7 +82,7 @@ export default function BlogIndex() {
               Have a question about your project?
             </h2>
             <p className="text-primary-foreground/60 mb-8 max-w-xl mx-auto">
-              Our team designs, fabricates, installs and inspects netting across the United States.
+              Our team designs, fabricates, installs, and inspects netting across the United States.
             </p>
             <Link
               to="/contact/"

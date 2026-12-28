@@ -124,7 +124,7 @@ export default function BlogPost() {
             </div>
           </div>
           <p className="text-xs text-foreground/55 mb-4">
-            Written by the Nets Unlimited team with AI drafting assistance. Facts are linked to their sources.
+            Written by the Nets Unlimited team with AI drafting assistance.
           </p>
         </div>
       </article>

@@ -19,7 +19,7 @@ export function BlogLink({ to, children }: { to: string; children: ReactNode }) 
   );
 }
 
-/** In-text link to an outside source (OSHA, PlayCore...). Opens in a new tab. */
+/** In-text link to an outside source (OSHA rules). Opens in a new tab. */
 export function ExtLink({ href, children }: { href: string; children: ReactNode }) {
   return (
     <a href={href} target="_blank" rel="noopener" className={`${linkClass} inline-flex items-baseline gap-0.5`}>
