@@ -2,4 +2,4 @@
 // links on application pages). When false the blogs are not built, linked or routed.
 // To launch: set true, restore the "Guides" section in public/llms.txt, and remove the
 // /blogs paths from src/data/unlistedPages.json so they enter the sitemap.
-export const SHOW_BLOGS = false;
+export const SHOW_BLOGS = true;
