@@ -23,6 +23,12 @@
   ],
   "routes": [
     {
+      "src": "/(.*)",
+      "has": [{ "type": "host", "value": ".*\\.vercel\\.app" }],
+      "headers": { "X-Robots-Tag": "noindex, nofollow" },
+      "continue": true
+    },
+    {
       "src": "/(about|services|services/netting-design-consultation|services/custom-net-fabrication|services/netting-installation|services/net-inspection-maintenance|blogs|blogs/[a-z0-9-]+|contact|privacy|gallery|applications/(?:zoo|waterpark|bridge|handrail|play|sport|protect|decorate)|gallery/(?:zoos|waterparks|bridges|handrails|play-elements|golf-and-sport|protection-netting|we-decorate))",
       "status": 301,
       "headers": { "Location": "/$1/" }
